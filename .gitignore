@@ -2,6 +2,8 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+build/
+*.egg-info/
 .env
 outputs/llm_cache/
 outputs/uploads/

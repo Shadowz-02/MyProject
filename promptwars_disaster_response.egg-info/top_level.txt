@@ -1,6 +1,0 @@
-agents
-app
-data
-geo
-schemas
-vision

@@ -1,5 +1,7 @@
 .venv
 .git
+build
+*.egg-info
 tests
 notebooks
 models
