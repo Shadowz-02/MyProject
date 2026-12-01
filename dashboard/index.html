@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptWars × TechSpark — Agentic AI Disaster Response</title>
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">ISRO DMSP ALIGNED</div>
+      <div>
+        <h1>Agentic AI Disaster Assessment &amp; Emergency Response</h1>
+        <p class="subtitle">Chennai (Adyar / Velachery) &middot; Multi-Temporal Optical + Sentinel-1 SAR + Edge YOLO11n + 5-Agent LangGraph</p>
+      </div>
+    </div>
+    <div class="actions">
+      <span id="llmBadge" class="pill pill-info">LLM: checking...</span>
+      <button id="btnRunPipeline" class="btn btn-primary" title="Re-run full vision, satellite, georeferencing & 5-agent pipeline">Re-run Pipeline</button>
+      <label class="btn btn-secondary upload-label" title="Upload custom UAV MP4 + optional telemetry JSON">
+        Upload UAV Clip
+        <input type="file" id="uploadVideoInput" accept="video/*" hidden />
+      </label>
+      <button id="btnResetRoads" class="btn btn-secondary">Reset Road Blocks</button>
+      <a href="/api/export/geojson" class="btn btn-outline">GeoJSON</a>
+      <a href="/api/export/csv" class="btn btn-outline">CSV</a>
+      <a href="/api/export/dispatch" class="btn btn-outline">Dispatch JSON</a>
+    </div>
+  </header>
+
+  <section class="kpi-strip">
+    <div class="kpi-card">
+      <span class="kpi-label">Georeferenced Detections</span>
+      <strong id="kpiDetections" class="kpi-value">--</strong>
+      <span id="kpiDetBreakdown" class="kpi-sub">--</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Satellite Flood Extent</span>
+      <strong id="kpiFloodArea" class="kpi-value">--</strong>
+      <span id="kpiSatIndices" class="kpi-sub">--</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Road Network Status</span>
+      <strong id="kpiRoads" class="kpi-value">--</strong>
+      <span id="kpiFloodedRoads" class="kpi-sub">--</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Georeferencing MPE</span>
+      <strong id="kpiMpe" class="kpi-value">--</strong>
+      <span id="kpiMpeStatus" class="kpi-sub">Target &le; 10.0 m</span>
+    </div>
+    <div class="kpi-card">
+      <span class="kpi-label">Edge ONNX INT8 Speed</span>
+      <strong id="kpiFps" class="kpi-value">--</strong>
+      <span id="kpiLatency" class="kpi-sub">--</span>
+    </div>
+  </section>
+
+  <main class="workspace">
+    <!-- Left Column: Annotated UAV Video & Detection Timeline -->
+    <section class="panel video-panel">
+      <div class="panel-header">
+        <h2>Annotated UAV Feed (H.264 ONNX INT8)</h2>
+        <span id="videoTimeBadge" class="badge">t = 0.00s</span>
+      </div>
+      <div class="video-wrap">
+        <video id="uavVideo" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="sub-header">
+        <h3>Synced Detections (click to seek &amp; locate)</h3>
+        <span id="detCountLabel" class="muted">0 records</span>
+      </div>
+      <div id="detectionList" class="scroll-list"></div>
+    </section>
+
+    <!-- Center Column: Interactive Leaflet Map -->
+    <section class="panel map-panel">
+      <div class="panel-header">
+        <h2>Geospatial Situation &amp; Rescue Map</h2>
+        <div class="layer-toggles">
+          <label><input type="checkbox" data-layer="detections" checked /> Detections</label>
+          <label><input type="checkbox" data-layer="zones" checked /> Priority Zones</label>
+          <label><input type="checkbox" data-layer="sar" checked /> SAR Flood</label>
+          <label><input type="checkbox" data-layer="optical" /> Optical Damage</label>
+          <label><input type="checkbox" data-layer="roads" checked /> Roads (Click to Block)</label>
+          <label><input type="checkbox" data-layer="routes" checked /> Rescue Routes</label>
+          <label><input type="checkbox" data-layer="facilities" checked /> Facilities</label>
+        </div>
+      </div>
+      <div id="map"></div>
+      <div class="map-legend">
+        <span><i class="dot dot-person"></i> Person</span>
+        <span><i class="dot dot-vehicle"></i> Vehicle</span>
+        <span><i class="dot dot-sar"></i> SAR Flood Zone</span>
+        <span><i class="line line-ok"></i> Passable Road</span>
+        <span><i class="line line-blocked"></i> Flooded / Blocked Road</span>
+        <span><i class="line line-route"></i> Active Rescue Route</span>
+        <span class="muted">Tip: Click any road segment to toggle blockage &amp; trigger live agent rerouting.</span>
+      </div>
+    </section>
+
+    <!-- Right Column: Tabbed Agentic Decision Support & Benchmarks -->
+    <section class="panel sidebar-panel">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="dispatch">Priority &amp; Dispatch</button>
+        <button class="tab-btn" data-tab="agents">5-Agent Trace</button>
+        <button class="tab-btn" data-tab="metrics">MPE &amp; Edge Audit</button>
+      </div>
+
+      <div id="tab-dispatch" class="tab-content active">
+        <div class="sub-header"><h3>Ranked Priority Zones</h3></div>
+        <div id="zonesList" class="stack"></div>
+        <div class="sub-header"><h3>Recommended Resource Dispatch</h3></div>
+        <div id="dispatchList" class="stack"></div>
+      </div>
+
+      <div id="tab-agents" class="tab-content">
+        <div class="sub-header"><h3>LangGraph 5-Agent Execution Trace</h3></div>
+        <div id="agentTraceList" class="stack"></div>
+      </div>
+
+      <div id="tab-metrics" class="tab-content">
+        <div class="sub-header"><h3>Georeferencing Accuracy (Target &le; 10 m)</h3></div>
+        <div id="mpeSummaryBox" class="card"></div>
+        <img id="mpeChartImg" class="audit-img" alt="MPE Accuracy Report Chart" />
+        <div class="sub-header"><h3>Edge Vision Pipeline Benchmark</h3></div>
+        <div id="edgeBenchTable" class="card"></div>
+        <div class="sub-header"><h3>Multi-Temporal Satellite Comparison</h3></div>
+        <img id="satChartImg" class="audit-img" alt="Satellite Optical and SAR Comparison" />
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    crossorigin=""
+  ></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

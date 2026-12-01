@@ -1,0 +1,92 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP-VELACHERY-BUS-01-F3",
+      "frame_idx": 3,
+      "object_class": "vehicle",
+      "true_lat": 12.9794,
+      "true_lon": 80.2182,
+      "expected_bottom_uv": [
+        745.08,
+        187.82
+      ]
+    },
+    {
+      "checkpoint_id": "CP-VELACHERY-BUS-01-F6",
+      "frame_idx": 6,
+      "object_class": "vehicle",
+      "true_lat": 12.9794,
+      "true_lon": 80.2182,
+      "expected_bottom_uv": [
+        478.92,
+        526.06
+      ]
+    },
+    {
+      "checkpoint_id": "CP-VELACHERY-PEOPLE-02-F21",
+      "frame_idx": 21,
+      "object_class": "person",
+      "true_lat": 12.9814,
+      "true_lon": 80.2196,
+      "expected_bottom_uv": [
+        142.49,
+        154.45
+      ]
+    },
+    {
+      "checkpoint_id": "CP-TARAMANI-BUS-03-F42",
+      "frame_idx": 42,
+      "object_class": "vehicle",
+      "true_lat": 12.9834,
+      "true_lon": 80.2207,
+      "expected_bottom_uv": [
+        76.49,
+        175.74
+      ]
+    },
+    {
+      "checkpoint_id": "CP-TARAMANI-BUS-03-F45",
+      "frame_idx": 45,
+      "object_class": "vehicle",
+      "true_lat": 12.9834,
+      "true_lon": 80.2207,
+      "expected_bottom_uv": [
+        87.92,
+        389.95
+      ]
+    },
+    {
+      "checkpoint_id": "CP-TARAMANI-BUS-03-F48",
+      "frame_idx": 48,
+      "object_class": "vehicle",
+      "true_lat": 12.9834,
+      "true_lon": 80.2207,
+      "expected_bottom_uv": [
+        160.72,
+        668.91
+      ]
+    },
+    {
+      "checkpoint_id": "CP-ADYAR-PEOPLE-04-F66",
+      "frame_idx": 66,
+      "object_class": "person",
+      "true_lat": 12.9854,
+      "true_lon": 80.2206,
+      "expected_bottom_uv": [
+        836.55,
+        113.28
+      ]
+    },
+    {
+      "checkpoint_id": "CP-ADYAR-PEOPLE-04-F69",
+      "frame_idx": 69,
+      "object_class": "person",
+      "true_lat": 12.9854,
+      "true_lon": 80.2206,
+      "expected_bottom_uv": [
+        1195.66,
+        202.74
+      ]
+    }
+  ]
+}

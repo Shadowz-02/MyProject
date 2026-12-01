@@ -1,0 +1,48 @@
+{
+  "staging_bases": [
+    {
+      "id": "RES-BOAT-01",
+      "resource_type": "rescue_boat",
+      "name": "NDRF Inflatable Rescue Boat Unit Alpha",
+      "units_available": 4,
+      "capacity_people_per_unit": 8,
+      "speed_kmh": 18.0,
+      "base_name": "Adyar Fire & Rescue Staging Station",
+      "lat": 12.9918,
+      "lon": 80.2242
+    },
+    {
+      "id": "RES-AMB-01",
+      "resource_type": "ambulance",
+      "name": "108 Emergency Medical Ambulance Fleet",
+      "units_available": 5,
+      "capacity_people_per_unit": 2,
+      "speed_kmh": 32.0,
+      "base_name": "Guindy Multi-Specialty Emergency Hospital",
+      "lat": 12.9862,
+      "lon": 80.2145
+    },
+    {
+      "id": "RES-NDRF-01",
+      "resource_type": "ndrf_team",
+      "name": "SDRF / NDRF Swift-Water Extraction Team",
+      "units_available": 3,
+      "capacity_people_per_unit": 12,
+      "speed_kmh": 24.0,
+      "base_name": "Velachery Government Relief & Medical Camp",
+      "lat": 12.9768,
+      "lon": 80.2212
+    },
+    {
+      "id": "RES-AIR-01",
+      "resource_type": "airlift",
+      "name": "Coast Guard Relief Helicopter & Supply Drop",
+      "units_available": 1,
+      "capacity_people_per_unit": 14,
+      "speed_kmh": 140.0,
+      "base_name": "Taramani Helipad & Relief Depot",
+      "lat": 12.9782,
+      "lon": 80.2272
+    }
+  ]
+}

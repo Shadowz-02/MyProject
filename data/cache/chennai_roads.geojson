@@ -1,0 +1,31 @@
+{
+"type": "FeatureCollection",
+"name": "chennai_roads",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "u": 1, "v": 2, "key": 0, "length": 448.57255923650126, "name": "Velachery Main Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2205, 12.976 ], [ 80.221, 12.98 ] ] } },
+{ "type": "Feature", "properties": { "u": 1, "v": 9, "key": 0, "length": 672.07389504426385, "name": "Velachery-Taramani Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2205, 12.976 ], [ 80.2265, 12.9775 ] ] } },
+{ "type": "Feature", "properties": { "u": 2, "v": 1, "key": 0, "length": 448.57255923650126, "name": "Velachery Main Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.221, 12.98 ], [ 80.2205, 12.976 ] ] } },
+{ "type": "Feature", "properties": { "u": 2, "v": 3, "key": 0, "length": 503.86897711612204, "name": "Velachery Bypass Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.221, 12.98 ], [ 80.2215, 12.9845 ] ] } },
+{ "type": "Feature", "properties": { "u": 2, "v": 6, "key": 0, "length": 777.63910035493109, "name": "Race Course Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.221, 12.98 ], [ 80.214, 12.9815 ] ] } },
+{ "type": "Feature", "properties": { "u": 3, "v": 2, "key": 0, "length": 503.86897711612204, "name": "Velachery Bypass Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2215, 12.9845 ], [ 80.221, 12.98 ] ] } },
+{ "type": "Feature", "properties": { "u": 3, "v": 4, "key": 0, "length": 448.57255923631482, "name": "100 Feet Taramani Link Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2215, 12.9845 ], [ 80.222, 12.9885 ] ] } },
+{ "type": "Feature", "properties": { "u": 3, "v": 7, "key": 0, "length": 672.07389504431296, "name": "Gandhi Mandapam Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2215, 12.9845 ], [ 80.2155, 12.986 ] ] } },
+{ "type": "Feature", "properties": { "u": 4, "v": 3, "key": 0, "length": 448.57255923631482, "name": "100 Feet Taramani Link Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.222, 12.9885 ], [ 80.2215, 12.9845 ] ] } },
+{ "type": "Feature", "properties": { "u": 4, "v": 5, "key": 0, "length": 422.24555284847679, "name": "Adyar Bridge Approach" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.222, 12.9885 ], [ 80.2235, 12.992 ] ] } },
+{ "type": "Feature", "properties": { "u": 4, "v": 10, "key": 0, "length": 816.03561350081861, "name": "Adyar Canal Bank Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.222, 12.9885 ], [ 80.2275, 12.9835 ] ] } },
+{ "type": "Feature", "properties": { "u": 5, "v": 4, "key": 0, "length": 422.24555284847679, "name": "Adyar Bridge Approach" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2235, 12.992 ], [ 80.222, 12.9885 ] ] } },
+{ "type": "Feature", "properties": { "u": 5, "v": 8, "key": 0, "length": 724.74815136045868, "name": "Kotturpuram High Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2235, 12.992 ], [ 80.217, 12.9905 ] ] } },
+{ "type": "Feature", "properties": { "u": 6, "v": 2, "key": 0, "length": 777.63910035493109, "name": "Race Course Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.214, 12.9815 ], [ 80.221, 12.98 ] ] } },
+{ "type": "Feature", "properties": { "u": 6, "v": 7, "key": 0, "length": 526.71476730795382, "name": "Guindy Link Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.214, 12.9815 ], [ 80.2155, 12.986 ] ] } },
+{ "type": "Feature", "properties": { "u": 7, "v": 6, "key": 0, "length": 526.71476730795382, "name": "Guindy Link Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2155, 12.986 ], [ 80.214, 12.9815 ] ] } },
+{ "type": "Feature", "properties": { "u": 7, "v": 8, "key": 0, "length": 526.71476730747747, "name": "Sardar Patel Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2155, 12.986 ], [ 80.217, 12.9905 ] ] } },
+{ "type": "Feature", "properties": { "u": 7, "v": 3, "key": 0, "length": 672.07389504431296, "name": "Gandhi Mandapam Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2155, 12.986 ], [ 80.2215, 12.9845 ] ] } },
+{ "type": "Feature", "properties": { "u": 8, "v": 7, "key": 0, "length": 526.71476730747747, "name": "Sardar Patel Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.217, 12.9905 ], [ 80.2155, 12.986 ] ] } },
+{ "type": "Feature", "properties": { "u": 8, "v": 5, "key": 0, "length": 724.74815136045868, "name": "Kotturpuram High Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.217, 12.9905 ], [ 80.2235, 12.992 ] ] } },
+{ "type": "Feature", "properties": { "u": 9, "v": 1, "key": 0, "length": 672.07389504426385, "name": "Velachery-Taramani Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2265, 12.9775 ], [ 80.2205, 12.976 ] ] } },
+{ "type": "Feature", "properties": { "u": 9, "v": 10, "key": 0, "length": 676.67523702300957, "name": "IT Expressway Link" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2265, 12.9775 ], [ 80.2275, 12.9835 ] ] } },
+{ "type": "Feature", "properties": { "u": 10, "v": 9, "key": 0, "length": 676.67523702300957, "name": "IT Expressway Link" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2275, 12.9835 ], [ 80.2265, 12.9775 ] ] } },
+{ "type": "Feature", "properties": { "u": 10, "v": 4, "key": 0, "length": 816.03561350081861, "name": "Adyar Canal Bank Road" }, "geometry": { "type": "LineString", "coordinates": [ [ 80.2275, 12.9835 ], [ 80.222, 12.9885 ] ] } }
+]
+}

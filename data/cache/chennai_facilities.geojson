@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "chennai_facilities",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "name": "Velachery Government Relief & Medical Camp", "facility_type": "hospital" }, "geometry": { "type": "Point", "coordinates": [ 80.2212, 12.9768 ] } },
+{ "type": "Feature", "properties": { "name": "Guindy Multi-Specialty Emergency Hospital", "facility_type": "hospital" }, "geometry": { "type": "Point", "coordinates": [ 80.2145, 12.9862 ] } },
+{ "type": "Feature", "properties": { "name": "Anna University Flood Relief Shelter", "facility_type": "shelter" }, "geometry": { "type": "Point", "coordinates": [ 80.2175, 12.9908 ] } },
+{ "type": "Feature", "properties": { "name": "Adyar Fire & Rescue Staging Station", "facility_type": "fire_station" }, "geometry": { "type": "Point", "coordinates": [ 80.2242, 12.9918 ] } },
+{ "type": "Feature", "properties": { "name": "Taramani Helipad & Relief Depot", "facility_type": "shelter" }, "geometry": { "type": "Point", "coordinates": [ 80.2272, 12.9782 ] } }
+]
+}

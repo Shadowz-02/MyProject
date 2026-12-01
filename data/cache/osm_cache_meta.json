@@ -1,0 +1,11 @@
+{
+  "aoi": "Chennai (Adyar / Velachery)",
+  "center": [
+    12.9815,
+    80.218
+  ],
+  "radius_m": 1600,
+  "source": "fallback_offline (ResponseStatusCodeError)",
+  "road_edges": 24,
+  "facilities": 5
+}
