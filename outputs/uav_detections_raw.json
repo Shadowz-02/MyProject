@@ -1,0 +1,852 @@
+{
+  "video_input": "C:\\Users\\sarav\\Downloads\\Promptwars\\data\\sample_chennai\\uav_sample.mp4",
+  "annotated_video": "C:\\Users\\sarav\\Downloads\\Promptwars\\outputs\\annotated_uav.mp4",
+  "codec": "h264_libx264",
+  "model_variant": "onnx_int8",
+  "frames_processed": 90,
+  "fps": 15.0,
+  "mean_inference_ms": 164.36,
+  "detection_count": 60,
+  "detections": [
+    {
+      "id": "DET-0001",
+      "frame_idx": 3,
+      "timestamp_sec": 0.2,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7173,
+      "bbox_xyxy": [
+        641.17,
+        85.43,
+        686.86,
+        188.26
+      ]
+    },
+    {
+      "id": "DET-0002",
+      "frame_idx": 3,
+      "timestamp_sec": 0.2,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.664,
+      "bbox_xyxy": [
+        635.09,
+        31.82,
+        854.63,
+        185.29
+      ]
+    },
+    {
+      "id": "DET-0003",
+      "frame_idx": 3,
+      "timestamp_sec": 0.2,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.61,
+      "bbox_xyxy": [
+        691.78,
+        85.16,
+        726.23,
+        177.97
+      ]
+    },
+    {
+      "id": "DET-0004",
+      "frame_idx": 3,
+      "timestamp_sec": 0.2,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.26,
+      "bbox_xyxy": [
+        630.39,
+        33.83,
+        854.38,
+        183.8
+      ]
+    },
+    {
+      "id": "DET-0005",
+      "frame_idx": 4,
+      "timestamp_sec": 0.2667,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7814,
+      "bbox_xyxy": [
+        558.35,
+        126.38,
+        778.1,
+        283.41
+      ]
+    },
+    {
+      "id": "DET-0006",
+      "frame_idx": 4,
+      "timestamp_sec": 0.2667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.608,
+      "bbox_xyxy": [
+        564.47,
+        181.03,
+        611.38,
+        283.7
+      ]
+    },
+    {
+      "id": "DET-0007",
+      "frame_idx": 4,
+      "timestamp_sec": 0.2667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5597,
+      "bbox_xyxy": [
+        611.53,
+        178.92,
+        650.95,
+        272.53
+      ]
+    },
+    {
+      "id": "DET-0008",
+      "frame_idx": 5,
+      "timestamp_sec": 0.3333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.8106,
+      "bbox_xyxy": [
+        478.76,
+        292.38,
+        522.03,
+        395.88
+      ]
+    },
+    {
+      "id": "DET-0009",
+      "frame_idx": 5,
+      "timestamp_sec": 0.3333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6146,
+      "bbox_xyxy": [
+        524.97,
+        292.29,
+        562.46,
+        391.93
+      ]
+    },
+    {
+      "id": "DET-0010",
+      "frame_idx": 5,
+      "timestamp_sec": 0.3333,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.5187,
+      "bbox_xyxy": [
+        473.85,
+        239.83,
+        689.68,
+        396.16
+      ]
+    },
+    {
+      "id": "DET-0011",
+      "frame_idx": 6,
+      "timestamp_sec": 0.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7389,
+      "bbox_xyxy": [
+        376.69,
+        423.48,
+        420.62,
+        526.47
+      ]
+    },
+    {
+      "id": "DET-0012",
+      "frame_idx": 6,
+      "timestamp_sec": 0.4,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7102,
+      "bbox_xyxy": [
+        371.68,
+        369.75,
+        593.07,
+        526.34
+      ]
+    },
+    {
+      "id": "DET-0013",
+      "frame_idx": 6,
+      "timestamp_sec": 0.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4631,
+      "bbox_xyxy": [
+        421.78,
+        423.85,
+        462.29,
+        522.47
+      ]
+    },
+    {
+      "id": "DET-0014",
+      "frame_idx": 6,
+      "timestamp_sec": 0.4,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.2602,
+      "bbox_xyxy": [
+        369.34,
+        371.64,
+        590.71,
+        526.19
+      ]
+    },
+    {
+      "id": "DET-0015",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6984,
+      "bbox_xyxy": [
+        261.29,
+        579.71,
+        302.19,
+        680.44
+      ]
+    },
+    {
+      "id": "DET-0016",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6286,
+      "bbox_xyxy": [
+        306.81,
+        575.11,
+        344.36,
+        673.05
+      ]
+    },
+    {
+      "id": "DET-0017",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "vehicle",
+      "raw_label": "car",
+      "confidence": 0.3549,
+      "bbox_xyxy": [
+        249.93,
+        527.14,
+        471.36,
+        682.44
+      ]
+    },
+    {
+      "id": "DET-0018",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.3458,
+      "bbox_xyxy": [
+        250.45,
+        527.22,
+        471.64,
+        682.5
+      ]
+    },
+    {
+      "id": "DET-0019",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.325,
+      "bbox_xyxy": [
+        250.54,
+        526.14,
+        471.51,
+        683.53
+      ]
+    },
+    {
+      "id": "DET-0020",
+      "frame_idx": 21,
+      "timestamp_sec": 1.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5989,
+      "bbox_xyxy": [
+        156.29,
+        32.87,
+        265.72,
+        151.14
+      ]
+    },
+    {
+      "id": "DET-0021",
+      "frame_idx": 21,
+      "timestamp_sec": 1.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4766,
+      "bbox_xyxy": [
+        80.25,
+        34.99,
+        153.54,
+        150.85
+      ]
+    },
+    {
+      "id": "DET-0022",
+      "frame_idx": 22,
+      "timestamp_sec": 1.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7158,
+      "bbox_xyxy": [
+        86.54,
+        93.66,
+        184.53,
+        236.07
+      ]
+    },
+    {
+      "id": "DET-0023",
+      "frame_idx": 22,
+      "timestamp_sec": 1.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6424,
+      "bbox_xyxy": [
+        0.78,
+        118.45,
+        96.86,
+        237.56
+      ]
+    },
+    {
+      "id": "DET-0024",
+      "frame_idx": 23,
+      "timestamp_sec": 1.5333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.8361,
+      "bbox_xyxy": [
+        0.95,
+        188.81,
+        98.12,
+        333.49
+      ]
+    },
+    {
+      "id": "DET-0025",
+      "frame_idx": 42,
+      "timestamp_sec": 2.8,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7769,
+      "bbox_xyxy": [
+        0.68,
+        33.6,
+        184.66,
+        176.34
+      ]
+    },
+    {
+      "id": "DET-0026",
+      "frame_idx": 42,
+      "timestamp_sec": 2.8,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4644,
+      "bbox_xyxy": [
+        19.32,
+        71.95,
+        58.0,
+        168.77
+      ]
+    },
+    {
+      "id": "DET-0027",
+      "frame_idx": 42,
+      "timestamp_sec": 2.8,
+      "object_class": "vehicle",
+      "raw_label": "car",
+      "confidence": 0.2644,
+      "bbox_xyxy": [
+        0.19,
+        37.56,
+        185.06,
+        176.63
+      ]
+    },
+    {
+      "id": "DET-0028",
+      "frame_idx": 43,
+      "timestamp_sec": 2.8667,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.4728,
+      "bbox_xyxy": [
+        2.03,
+        91.5,
+        183.7,
+        241.63
+      ]
+    },
+    {
+      "id": "DET-0029",
+      "frame_idx": 43,
+      "timestamp_sec": 2.8667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4573,
+      "bbox_xyxy": [
+        15.95,
+        135.34,
+        58.26,
+        234.41
+      ]
+    },
+    {
+      "id": "DET-0030",
+      "frame_idx": 43,
+      "timestamp_sec": 2.8667,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.3868,
+      "bbox_xyxy": [
+        0.37,
+        90.01,
+        184.67,
+        242.25
+      ]
+    },
+    {
+      "id": "DET-0031",
+      "frame_idx": 44,
+      "timestamp_sec": 2.9333,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7403,
+      "bbox_xyxy": [
+        0.43,
+        159.04,
+        189.75,
+        318.57
+      ]
+    },
+    {
+      "id": "DET-0032",
+      "frame_idx": 44,
+      "timestamp_sec": 2.9333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.3933,
+      "bbox_xyxy": [
+        0.27,
+        214.5,
+        24.45,
+        311.01
+      ]
+    },
+    {
+      "id": "DET-0033",
+      "frame_idx": 44,
+      "timestamp_sec": 2.9333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.3612,
+      "bbox_xyxy": [
+        20.49,
+        209.28,
+        59.19,
+        302.31
+      ]
+    },
+    {
+      "id": "DET-0034",
+      "frame_idx": 45,
+      "timestamp_sec": 3.0,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7899,
+      "bbox_xyxy": [
+        0.32,
+        236.51,
+        195.48,
+        388.33
+      ]
+    },
+    {
+      "id": "DET-0035",
+      "frame_idx": 45,
+      "timestamp_sec": 3.0,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5422,
+      "bbox_xyxy": [
+        0.47,
+        294.21,
+        29.93,
+        387.97
+      ]
+    },
+    {
+      "id": "DET-0036",
+      "frame_idx": 45,
+      "timestamp_sec": 3.0,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4992,
+      "bbox_xyxy": [
+        37.58,
+        290.19,
+        70.03,
+        381.06
+      ]
+    },
+    {
+      "id": "DET-0037",
+      "frame_idx": 45,
+      "timestamp_sec": 3.0,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.4722,
+      "bbox_xyxy": [
+        2.27,
+        237.94,
+        198.48,
+        388.28
+      ]
+    },
+    {
+      "id": "DET-0038",
+      "frame_idx": 46,
+      "timestamp_sec": 3.0667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7492,
+      "bbox_xyxy": [
+        4.78,
+        373.52,
+        46.54,
+        471.64
+      ]
+    },
+    {
+      "id": "DET-0039",
+      "frame_idx": 46,
+      "timestamp_sec": 3.0667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6245,
+      "bbox_xyxy": [
+        50.19,
+        375.43,
+        85.88,
+        461.4
+      ]
+    },
+    {
+      "id": "DET-0040",
+      "frame_idx": 46,
+      "timestamp_sec": 3.0667,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.5777,
+      "bbox_xyxy": [
+        0.95,
+        322.38,
+        210.21,
+        474.74
+      ]
+    },
+    {
+      "id": "DET-0041",
+      "frame_idx": 46,
+      "timestamp_sec": 3.0667,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.3982,
+      "bbox_xyxy": [
+        1.16,
+        322.46,
+        211.11,
+        474.22
+      ]
+    },
+    {
+      "id": "DET-0042",
+      "frame_idx": 47,
+      "timestamp_sec": 3.1333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7175,
+      "bbox_xyxy": [
+        27.18,
+        466.71,
+        71.21,
+        567.64
+      ]
+    },
+    {
+      "id": "DET-0043",
+      "frame_idx": 47,
+      "timestamp_sec": 3.1333,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.5589,
+      "bbox_xyxy": [
+        20.45,
+        415.51,
+        236.56,
+        566.98
+      ]
+    },
+    {
+      "id": "DET-0044",
+      "frame_idx": 47,
+      "timestamp_sec": 3.1333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.364,
+      "bbox_xyxy": [
+        73.57,
+        466.29,
+        109.65,
+        556.94
+      ]
+    },
+    {
+      "id": "DET-0045",
+      "frame_idx": 48,
+      "timestamp_sec": 3.2,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6443,
+      "bbox_xyxy": [
+        60.81,
+        570.12,
+        103.33,
+        668.1
+      ]
+    },
+    {
+      "id": "DET-0046",
+      "frame_idx": 48,
+      "timestamp_sec": 3.2,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.4997,
+      "bbox_xyxy": [
+        51.12,
+        517.57,
+        268.07,
+        666.42
+      ]
+    },
+    {
+      "id": "DET-0047",
+      "frame_idx": 48,
+      "timestamp_sec": 3.2,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4926,
+      "bbox_xyxy": [
+        106.91,
+        567.66,
+        143.04,
+        662.03
+      ]
+    },
+    {
+      "id": "DET-0048",
+      "frame_idx": 48,
+      "timestamp_sec": 3.2,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.3963,
+      "bbox_xyxy": [
+        54.72,
+        518.48,
+        267.3,
+        669.7
+      ]
+    },
+    {
+      "id": "DET-0049",
+      "frame_idx": 49,
+      "timestamp_sec": 3.2667,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.5669,
+      "bbox_xyxy": [
+        98.91,
+        628.32,
+        313.0,
+        718.47
+      ]
+    },
+    {
+      "id": "DET-0050",
+      "frame_idx": 49,
+      "timestamp_sec": 3.2667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5283,
+      "bbox_xyxy": [
+        158.48,
+        677.21,
+        184.81,
+        716.98
+      ]
+    },
+    {
+      "id": "DET-0051",
+      "frame_idx": 49,
+      "timestamp_sec": 3.2667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.471,
+      "bbox_xyxy": [
+        109.52,
+        681.48,
+        144.18,
+        719.02
+      ]
+    },
+    {
+      "id": "DET-0052",
+      "frame_idx": 66,
+      "timestamp_sec": 4.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.3007,
+      "bbox_xyxy": [
+        716.83,
+        31.28,
+        957.19,
+        112.51
+      ]
+    },
+    {
+      "id": "DET-0053",
+      "frame_idx": 67,
+      "timestamp_sec": 4.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6742,
+      "bbox_xyxy": [
+        950.37,
+        32.63,
+        1069.8,
+        141.86
+      ]
+    },
+    {
+      "id": "DET-0054",
+      "frame_idx": 67,
+      "timestamp_sec": 4.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4293,
+      "bbox_xyxy": [
+        826.55,
+        32.8,
+        912.44,
+        139.86
+      ]
+    },
+    {
+      "id": "DET-0055",
+      "frame_idx": 67,
+      "timestamp_sec": 4.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4256,
+      "bbox_xyxy": [
+        889.32,
+        34.07,
+        958.8,
+        140.66
+      ]
+    },
+    {
+      "id": "DET-0056",
+      "frame_idx": 68,
+      "timestamp_sec": 4.5333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5364,
+      "bbox_xyxy": [
+        949.03,
+        33.9,
+        1034.4,
+        169.88
+      ]
+    },
+    {
+      "id": "DET-0057",
+      "frame_idx": 68,
+      "timestamp_sec": 4.5333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5169,
+      "bbox_xyxy": [
+        1093.41,
+        32.89,
+        1188.38,
+        170.43
+      ]
+    },
+    {
+      "id": "DET-0058",
+      "frame_idx": 68,
+      "timestamp_sec": 4.5333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5115,
+      "bbox_xyxy": [
+        1007.65,
+        55.65,
+        1081.05,
+        171.24
+      ]
+    },
+    {
+      "id": "DET-0059",
+      "frame_idx": 69,
+      "timestamp_sec": 4.6,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4905,
+      "bbox_xyxy": [
+        1216.44,
+        62.41,
+        1279.15,
+        200.22
+      ]
+    },
+    {
+      "id": "DET-0060",
+      "frame_idx": 69,
+      "timestamp_sec": 4.6,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.3891,
+      "bbox_xyxy": [
+        1137.04,
+        84.85,
+        1205.3,
+        200.79
+      ]
+    }
+  ]
+}

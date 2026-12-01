@@ -1,0 +1,2026 @@
+{
+  "mission_id": "MSN-8532916E",
+  "aoi_name": "Chennai (Adyar / Velachery)",
+  "created_at_utc": "2026-12-01T06:45:52.091911+00:00",
+  "detections": [
+    {
+      "id": "DET-0001",
+      "frame_idx": 3,
+      "timestamp_sec": 0.2,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7173,
+      "bbox_xyxy": [
+        641.17,
+        85.43,
+        686.86,
+        188.26
+      ],
+      "lat": 12.979426977014315,
+      "lon": 80.21811501747712,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0002",
+      "frame_idx": 3,
+      "timestamp_sec": 0.2,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.664,
+      "bbox_xyxy": [
+        635.09,
+        31.82,
+        854.63,
+        185.29
+      ],
+      "lat": 12.979403414486239,
+      "lon": 80.21820110317259,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0003",
+      "frame_idx": 3,
+      "timestamp_sec": 0.2,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.61,
+      "bbox_xyxy": [
+        691.78,
+        85.16,
+        726.23,
+        177.97
+      ],
+      "lat": 12.97942564136722,
+      "lon": 80.21816740224074,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0004",
+      "frame_idx": 3,
+      "timestamp_sec": 0.2,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.26,
+      "bbox_xyxy": [
+        630.39,
+        33.83,
+        854.38,
+        183.8
+      ],
+      "lat": 12.979406269023178,
+      "lon": 80.21819933015641,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0005",
+      "frame_idx": 4,
+      "timestamp_sec": 0.2667,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7814,
+      "bbox_xyxy": [
+        558.35,
+        126.38,
+        778.1,
+        283.41
+      ],
+      "lat": 12.97940057960569,
+      "lon": 80.2182004193621,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0006",
+      "frame_idx": 4,
+      "timestamp_sec": 0.2667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.608,
+      "bbox_xyxy": [
+        564.47,
+        181.03,
+        611.38,
+        283.7
+      ],
+      "lat": 12.979425950422103,
+      "lon": 80.21812211489738,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0007",
+      "frame_idx": 4,
+      "timestamp_sec": 0.2667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5597,
+      "bbox_xyxy": [
+        611.53,
+        178.92,
+        650.95,
+        272.53
+      ],
+      "lat": 12.979425473403152,
+      "lon": 80.21816879048292,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0008",
+      "frame_idx": 5,
+      "timestamp_sec": 0.3333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.8106,
+      "bbox_xyxy": [
+        478.76,
+        292.38,
+        522.03,
+        395.88
+      ],
+      "lat": 12.979423368093014,
+      "lon": 80.21812788633711,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0009",
+      "frame_idx": 5,
+      "timestamp_sec": 0.3333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6146,
+      "bbox_xyxy": [
+        524.97,
+        292.29,
+        562.46,
+        391.93
+      ],
+      "lat": 12.979414532056973,
+      "lon": 80.21816810445924,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0010",
+      "frame_idx": 5,
+      "timestamp_sec": 0.3333,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.5187,
+      "bbox_xyxy": [
+        473.85,
+        239.83,
+        689.68,
+        396.16
+      ],
+      "lat": 12.97939876946576,
+      "lon": 80.2182011609287,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0011",
+      "frame_idx": 6,
+      "timestamp_sec": 0.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7389,
+      "bbox_xyxy": [
+        376.69,
+        423.48,
+        420.62,
+        526.47
+      ],
+      "lat": 12.979421862970089,
+      "lon": 80.2181332943858,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0012",
+      "frame_idx": 6,
+      "timestamp_sec": 0.4,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7102,
+      "bbox_xyxy": [
+        371.68,
+        369.75,
+        593.07,
+        526.34
+      ],
+      "lat": 12.979398764724706,
+      "lon": 80.21820281633511,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0013",
+      "frame_idx": 6,
+      "timestamp_sec": 0.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4631,
+      "bbox_xyxy": [
+        421.78,
+        423.85,
+        462.29,
+        522.47
+      ],
+      "lat": 12.979413426893483,
+      "lon": 80.2181701017792,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0014",
+      "frame_idx": 6,
+      "timestamp_sec": 0.4,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.2602,
+      "bbox_xyxy": [
+        369.34,
+        371.64,
+        590.71,
+        526.19
+      ],
+      "lat": 12.979399549834977,
+      "lon": 80.21820089830182,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0015",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6984,
+      "bbox_xyxy": [
+        261.29,
+        579.71,
+        302.19,
+        680.44
+      ],
+      "lat": 12.979420625976218,
+      "lon": 80.21814027650096,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0016",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6286,
+      "bbox_xyxy": [
+        306.81,
+        575.11,
+        344.36,
+        673.05
+      ],
+      "lat": 12.97941510812592,
+      "lon": 80.21817443948002,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0017",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "vehicle",
+      "raw_label": "car",
+      "confidence": 0.3549,
+      "bbox_xyxy": [
+        249.93,
+        527.14,
+        471.36,
+        682.44
+      ],
+      "lat": 12.979398951630015,
+      "lon": 80.21819989906761,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0018",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.3458,
+      "bbox_xyxy": [
+        250.45,
+        527.22,
+        471.64,
+        682.5
+      ],
+      "lat": 12.979398804039489,
+      "lon": 80.21820019430629,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0019",
+      "frame_idx": 7,
+      "timestamp_sec": 0.4667,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.325,
+      "bbox_xyxy": [
+        250.54,
+        526.14,
+        471.51,
+        683.53
+      ],
+      "lat": 12.9793980279792,
+      "lon": 80.2182000413958,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-01",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0020",
+      "frame_idx": 21,
+      "timestamp_sec": 1.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5989,
+      "bbox_xyxy": [
+        156.29,
+        32.87,
+        265.72,
+        151.14
+      ],
+      "lat": 12.981377762677083,
+      "lon": 80.21967410059926,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-02",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0021",
+      "frame_idx": 21,
+      "timestamp_sec": 1.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4766,
+      "bbox_xyxy": [
+        80.25,
+        34.99,
+        153.54,
+        150.85
+      ],
+      "lat": 12.981415951906724,
+      "lon": 80.21957303556756,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-02",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0022",
+      "frame_idx": 22,
+      "timestamp_sec": 1.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7158,
+      "bbox_xyxy": [
+        86.54,
+        93.66,
+        184.53,
+        236.07
+      ],
+      "lat": 12.981376336744159,
+      "lon": 80.21967396317959,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-02",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0023",
+      "frame_idx": 22,
+      "timestamp_sec": 1.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6424,
+      "bbox_xyxy": [
+        0.78,
+        118.45,
+        96.86,
+        237.56
+      ],
+      "lat": 12.981406980720683,
+      "lon": 80.21958666452146,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-02",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0024",
+      "frame_idx": 23,
+      "timestamp_sec": 1.5333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.8361,
+      "bbox_xyxy": [
+        0.95,
+        188.81,
+        98.12,
+        333.49
+      ],
+      "lat": 12.981374744659705,
+      "lon": 80.21967055645624,
+      "ground_error_est_m": null,
+      "damage_level": "Minor",
+      "cluster_id": "CLU-02",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0025",
+      "frame_idx": 42,
+      "timestamp_sec": 2.8,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7769,
+      "bbox_xyxy": [
+        0.68,
+        33.6,
+        184.66,
+        176.34
+      ],
+      "lat": 12.983391925891956,
+      "lon": 80.22071640397942,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0026",
+      "frame_idx": 42,
+      "timestamp_sec": 2.8,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4644,
+      "bbox_xyxy": [
+        19.32,
+        71.95,
+        58.0,
+        168.77
+      ],
+      "lat": 12.983427310588063,
+      "lon": 80.2206624338369,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0027",
+      "frame_idx": 42,
+      "timestamp_sec": 2.8,
+      "object_class": "vehicle",
+      "raw_label": "car",
+      "confidence": 0.2644,
+      "bbox_xyxy": [
+        0.19,
+        37.56,
+        185.06,
+        176.63
+      ],
+      "lat": 12.983391502172966,
+      "lon": 80.220716309414,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0028",
+      "frame_idx": 43,
+      "timestamp_sec": 2.8667,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.4728,
+      "bbox_xyxy": [
+        2.03,
+        91.5,
+        183.7,
+        241.63
+      ],
+      "lat": 12.983392029192226,
+      "lon": 80.22071712755718,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0029",
+      "frame_idx": 43,
+      "timestamp_sec": 2.8667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4573,
+      "bbox_xyxy": [
+        15.95,
+        135.34,
+        58.26,
+        234.41
+      ],
+      "lat": 12.983425485421758,
+      "lon": 80.22066412133117,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0030",
+      "frame_idx": 43,
+      "timestamp_sec": 2.8667,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.3868,
+      "bbox_xyxy": [
+        0.37,
+        90.01,
+        184.67,
+        242.25
+      ],
+      "lat": 12.983391316048847,
+      "lon": 80.22071669791345,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0031",
+      "frame_idx": 44,
+      "timestamp_sec": 2.9333,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7403,
+      "bbox_xyxy": [
+        0.43,
+        159.04,
+        189.75,
+        318.57
+      ],
+      "lat": 12.983385670775773,
+      "lon": 80.22071417533238,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0032",
+      "frame_idx": 44,
+      "timestamp_sec": 2.9333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.3933,
+      "bbox_xyxy": [
+        0.27,
+        214.5,
+        24.45,
+        311.01
+      ],
+      "lat": 12.983428060399962,
+      "lon": 80.22063944474006,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0033",
+      "frame_idx": 44,
+      "timestamp_sec": 2.9333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.3612,
+      "bbox_xyxy": [
+        20.49,
+        209.28,
+        59.19,
+        302.31
+      ],
+      "lat": 12.983428168734273,
+      "lon": 80.2206655900616,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0034",
+      "frame_idx": 45,
+      "timestamp_sec": 3.0,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.7899,
+      "bbox_xyxy": [
+        0.32,
+        236.51,
+        195.48,
+        388.33
+      ],
+      "lat": 12.983397969252035,
+      "lon": 80.22070891142232,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0035",
+      "frame_idx": 45,
+      "timestamp_sec": 3.0,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5422,
+      "bbox_xyxy": [
+        0.47,
+        294.21,
+        29.93,
+        387.97
+      ],
+      "lat": 12.983429799823735,
+      "lon": 80.22063721868086,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0036",
+      "frame_idx": 45,
+      "timestamp_sec": 3.0,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4992,
+      "bbox_xyxy": [
+        37.58,
+        290.19,
+        70.03,
+        381.06
+      ],
+      "lat": 12.98342299429885,
+      "lon": 80.22067146798196,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0037",
+      "frame_idx": 45,
+      "timestamp_sec": 3.0,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.4722,
+      "bbox_xyxy": [
+        2.27,
+        237.94,
+        198.48,
+        388.28
+      ],
+      "lat": 12.983397084983997,
+      "lon": 80.22071106475806,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0038",
+      "frame_idx": 46,
+      "timestamp_sec": 3.0667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7492,
+      "bbox_xyxy": [
+        4.78,
+        373.52,
+        46.54,
+        471.64
+      ],
+      "lat": 12.983431053231643,
+      "lon": 80.22063623440523,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0039",
+      "frame_idx": 46,
+      "timestamp_sec": 3.0667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6245,
+      "bbox_xyxy": [
+        50.19,
+        375.43,
+        85.88,
+        461.4
+      ],
+      "lat": 12.98342616992734,
+      "lon": 80.22067208129201,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0040",
+      "frame_idx": 46,
+      "timestamp_sec": 3.0667,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.5777,
+      "bbox_xyxy": [
+        0.95,
+        322.38,
+        210.21,
+        474.74
+      ],
+      "lat": 12.983399076628535,
+      "lon": 80.22070135347275,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0041",
+      "frame_idx": 46,
+      "timestamp_sec": 3.0667,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.3982,
+      "bbox_xyxy": [
+        1.16,
+        322.46,
+        211.11,
+        474.22
+      ],
+      "lat": 12.9833993961423,
+      "lon": 80.22070187359779,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0042",
+      "frame_idx": 47,
+      "timestamp_sec": 3.1333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.7175,
+      "bbox_xyxy": [
+        27.18,
+        466.71,
+        71.21,
+        567.64
+      ],
+      "lat": 12.9834263986773,
+      "lon": 80.22063946803522,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0043",
+      "frame_idx": 47,
+      "timestamp_sec": 3.1333,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.5589,
+      "bbox_xyxy": [
+        20.45,
+        415.51,
+        236.56,
+        566.98
+      ],
+      "lat": 12.983399854181426,
+      "lon": 80.2207007062225,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0044",
+      "frame_idx": 47,
+      "timestamp_sec": 3.1333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.364,
+      "bbox_xyxy": [
+        73.57,
+        466.29,
+        109.65,
+        556.94
+      ],
+      "lat": 12.983421507701,
+      "lon": 80.22067334504034,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0045",
+      "frame_idx": 48,
+      "timestamp_sec": 3.2,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6443,
+      "bbox_xyxy": [
+        60.81,
+        570.12,
+        103.33,
+        668.1
+      ],
+      "lat": 12.98342608417807,
+      "lon": 80.22064305903328,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0046",
+      "frame_idx": 48,
+      "timestamp_sec": 3.2,
+      "object_class": "vehicle",
+      "raw_label": "bus",
+      "confidence": 0.4997,
+      "bbox_xyxy": [
+        51.12,
+        517.57,
+        268.07,
+        666.42
+      ],
+      "lat": 12.983402284454012,
+      "lon": 80.22069954324053,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0047",
+      "frame_idx": 48,
+      "timestamp_sec": 3.2,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4926,
+      "bbox_xyxy": [
+        106.91,
+        567.66,
+        143.04,
+        662.03
+      ],
+      "lat": 12.983416983723345,
+      "lon": 80.22067488486883,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0048",
+      "frame_idx": 48,
+      "timestamp_sec": 3.2,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.3963,
+      "bbox_xyxy": [
+        54.72,
+        518.48,
+        267.3,
+        669.7
+      ],
+      "lat": 12.983399262961148,
+      "lon": 80.22070015526211,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0049",
+      "frame_idx": 49,
+      "timestamp_sec": 3.2667,
+      "object_class": "vehicle",
+      "raw_label": "truck",
+      "confidence": 0.5669,
+      "bbox_xyxy": [
+        98.91,
+        628.32,
+        313.0,
+        718.47
+      ],
+      "lat": 12.98344385115783,
+      "lon": 80.22070943134179,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0050",
+      "frame_idx": 49,
+      "timestamp_sec": 3.2667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5283,
+      "bbox_xyxy": [
+        158.48,
+        677.21,
+        184.81,
+        716.98
+      ],
+      "lat": 12.983455801940428,
+      "lon": 80.2206854565785,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0051",
+      "frame_idx": 49,
+      "timestamp_sec": 3.2667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.471,
+      "bbox_xyxy": [
+        109.52,
+        681.48,
+        144.18,
+        719.02
+      ],
+      "lat": 12.983468466077577,
+      "lon": 80.22065366327503,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-03",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0052",
+      "frame_idx": 66,
+      "timestamp_sec": 4.4,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.3007,
+      "bbox_xyxy": [
+        716.83,
+        31.28,
+        957.19,
+        112.51
+      ],
+      "lat": 12.985400731235769,
+      "lon": 80.22060106649641,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0053",
+      "frame_idx": 67,
+      "timestamp_sec": 4.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.6742,
+      "bbox_xyxy": [
+        950.37,
+        32.63,
+        1069.8,
+        141.86
+      ],
+      "lat": 12.985370639990414,
+      "lon": 80.2206621659872,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0054",
+      "frame_idx": 67,
+      "timestamp_sec": 4.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4293,
+      "bbox_xyxy": [
+        826.55,
+        32.8,
+        912.44,
+        139.86
+      ],
+      "lat": 12.985443114844944,
+      "lon": 80.22052412198123,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0055",
+      "frame_idx": 67,
+      "timestamp_sec": 4.4667,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4256,
+      "bbox_xyxy": [
+        889.32,
+        34.07,
+        958.8,
+        140.66
+      ],
+      "lat": 12.985414929377319,
+      "lon": 80.22057772909048,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0056",
+      "frame_idx": 68,
+      "timestamp_sec": 4.5333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5364,
+      "bbox_xyxy": [
+        949.03,
+        33.9,
+        1034.4,
+        169.88
+      ],
+      "lat": 12.98544056624602,
+      "lon": 80.22052860004214,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0057",
+      "frame_idx": 68,
+      "timestamp_sec": 4.5333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5169,
+      "bbox_xyxy": [
+        1093.41,
+        32.89,
+        1188.38,
+        170.43
+      ],
+      "lat": 12.985367000480023,
+      "lon": 80.22067297279844,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0058",
+      "frame_idx": 68,
+      "timestamp_sec": 4.5333,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.5115,
+      "bbox_xyxy": [
+        1007.65,
+        55.65,
+        1081.05,
+        171.24
+      ],
+      "lat": 12.985413280047295,
+      "lon": 80.22057840982077,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0059",
+      "frame_idx": 69,
+      "timestamp_sec": 4.6,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.4905,
+      "bbox_xyxy": [
+        1216.44,
+        62.41,
+        1279.15,
+        200.22
+      ],
+      "lat": 12.985377528786195,
+      "lon": 80.22065193472842,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    },
+    {
+      "id": "DET-0060",
+      "frame_idx": 69,
+      "timestamp_sec": 4.6,
+      "object_class": "person",
+      "raw_label": "person",
+      "confidence": 0.3891,
+      "bbox_xyxy": [
+        1137.04,
+        84.85,
+        1205.3,
+        200.79
+      ],
+      "lat": 12.985413714754529,
+      "lon": 80.22057869051552,
+      "ground_error_est_m": null,
+      "damage_level": "Destroyed",
+      "cluster_id": "CLU-04",
+      "horizon_flagged": false
+    }
+  ],
+  "satellite_summary": {
+    "aoi_name": "Chennai (Adyar / Velachery)",
+    "flood_area_sq_km": 1.3028,
+    "affected_road_km": 3.868,
+    "sar_flood_geojson_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\outputs\\sat_sar_flood.geojson",
+    "optical_damage_geojson_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\outputs\\sat_optical_damage.geojson",
+    "band_indices": {
+      "mean_delta_ndwi_flooded": 0.9115,
+      "mean_sar_drop_db_flooded": -8.442,
+      "mean_mndwi_flooded": 0.7584,
+      "mean_ndvi_aoi": 0.2416,
+      "mean_ndmi_flooded": 0.2696,
+      "mean_red_edge_ratio": 1.4209
+    },
+    "severity_breakdown": {
+      "No Damage": 0,
+      "Minor": 0,
+      "Major": 3,
+      "Destroyed": 1
+    }
+  },
+  "clusters": [
+    {
+      "cluster_id": "CLU-01",
+      "center_lat": 12.9794114,
+      "center_lon": 80.2181733,
+      "person_count": 10,
+      "vehicle_count": 9,
+      "building_count": 0,
+      "avg_confidence": 0.5615,
+      "needs_human_review": true,
+      "summary": "CLU-01: 10 people, 9 vehicles, 0 buildings at (12.97941, 80.21817) | avg conf 0.56",
+      "detection_ids": [
+        "DET-0001",
+        "DET-0002",
+        "DET-0003",
+        "DET-0004",
+        "DET-0005",
+        "DET-0006",
+        "DET-0007",
+        "DET-0008",
+        "DET-0009",
+        "DET-0010",
+        "DET-0011",
+        "DET-0012",
+        "DET-0013",
+        "DET-0014",
+        "DET-0015",
+        "DET-0016",
+        "DET-0017",
+        "DET-0018",
+        "DET-0019"
+      ]
+    },
+    {
+      "cluster_id": "CLU-02",
+      "center_lat": 12.9813904,
+      "center_lon": 80.2196357,
+      "person_count": 5,
+      "vehicle_count": 0,
+      "building_count": 0,
+      "avg_confidence": 0.654,
+      "needs_human_review": false,
+      "summary": "CLU-02: 5 people, 0 vehicles, 0 buildings at (12.98139, 80.21964) | avg conf 0.65",
+      "detection_ids": [
+        "DET-0020",
+        "DET-0021",
+        "DET-0022",
+        "DET-0023",
+        "DET-0024"
+      ]
+    },
+    {
+      "cluster_id": "CLU-03",
+      "center_lat": 12.9834158,
+      "center_lon": 80.2206827,
+      "person_count": 14,
+      "vehicle_count": 13,
+      "building_count": 0,
+      "avg_confidence": 0.5263,
+      "needs_human_review": true,
+      "summary": "CLU-03: 14 people, 13 vehicles, 0 buildings at (12.98342, 80.22068) | avg conf 0.53",
+      "detection_ids": [
+        "DET-0025",
+        "DET-0026",
+        "DET-0027",
+        "DET-0028",
+        "DET-0029",
+        "DET-0030",
+        "DET-0031",
+        "DET-0032",
+        "DET-0033",
+        "DET-0034",
+        "DET-0035",
+        "DET-0036",
+        "DET-0037",
+        "DET-0038",
+        "DET-0039",
+        "DET-0040",
+        "DET-0041",
+        "DET-0042",
+        "DET-0043",
+        "DET-0044",
+        "DET-0045",
+        "DET-0046",
+        "DET-0047",
+        "DET-0048",
+        "DET-0049",
+        "DET-0050",
+        "DET-0051"
+      ]
+    },
+    {
+      "cluster_id": "CLU-04",
+      "center_lat": 12.9854046,
+      "center_lon": 80.2205973,
+      "person_count": 9,
+      "vehicle_count": 0,
+      "building_count": 0,
+      "avg_confidence": 0.4749,
+      "needs_human_review": true,
+      "summary": "CLU-04: 9 people, 0 vehicles, 0 buildings at (12.98540, 80.22060) | avg conf 0.47",
+      "detection_ids": [
+        "DET-0052",
+        "DET-0053",
+        "DET-0054",
+        "DET-0055",
+        "DET-0056",
+        "DET-0057",
+        "DET-0058",
+        "DET-0059",
+        "DET-0060"
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "ZONE-04",
+      "cluster_id": "CLU-04",
+      "center_lat": 12.9854046,
+      "center_lon": 80.2205973,
+      "damage_level": "Destroyed",
+      "trapped_people": 5,
+      "flooded_road_km": 1.625,
+      "nearby_facilities": [
+        "Guindy Multi-Specialty Emergency Hospital",
+        "Anna University Flood Relief Shelter",
+        "Adyar Fire & Rescue Staging Station"
+      ],
+      "road_accessible": false,
+      "recommended_transport": "airlift",
+      "priority_score": 91.5,
+      "priority_rank": 1,
+      "rationale": "Rank #1 (score=91.5): Destroyed damage, ~5 trapped, road_accessible=False -> airlift."
+    },
+    {
+      "zone_id": "ZONE-03",
+      "cluster_id": "CLU-03",
+      "center_lat": 12.9834158,
+      "center_lon": 80.2206827,
+      "damage_level": "Destroyed",
+      "trapped_people": 4,
+      "flooded_road_km": 1.625,
+      "nearby_facilities": [
+        "Velachery Government Relief & Medical Camp",
+        "Guindy Multi-Specialty Emergency Hospital",
+        "Anna University Flood Relief Shelter"
+      ],
+      "road_accessible": false,
+      "recommended_transport": "airlift",
+      "priority_score": 87.5,
+      "priority_rank": 2,
+      "rationale": "Rank #2 (score=87.5): Destroyed damage, ~4 trapped, road_accessible=False -> airlift."
+    },
+    {
+      "zone_id": "ZONE-01",
+      "cluster_id": "CLU-01",
+      "center_lat": 12.9794114,
+      "center_lon": 80.2181733,
+      "damage_level": "Minor",
+      "trapped_people": 4,
+      "flooded_road_km": 0.504,
+      "nearby_facilities": [
+        "Velachery Government Relief & Medical Camp",
+        "Taramani Helipad & Relief Depot",
+        "Guindy Multi-Specialty Emergency Hospital"
+      ],
+      "road_accessible": true,
+      "recommended_transport": "ambulance",
+      "priority_score": 35.0,
+      "priority_rank": 3,
+      "rationale": "Rank #3 (score=35.0): Minor damage, ~4 trapped, road_accessible=True -> ambulance."
+    },
+    {
+      "zone_id": "ZONE-02",
+      "cluster_id": "CLU-02",
+      "center_lat": 12.9813904,
+      "center_lon": 80.2196357,
+      "damage_level": "Minor",
+      "trapped_people": 4,
+      "flooded_road_km": 0.504,
+      "nearby_facilities": [
+        "Velachery Government Relief & Medical Camp",
+        "Taramani Helipad & Relief Depot",
+        "Guindy Multi-Specialty Emergency Hospital"
+      ],
+      "road_accessible": true,
+      "recommended_transport": "ambulance",
+      "priority_score": 35.0,
+      "priority_rank": 4,
+      "rationale": "Rank #4 (score=35.0): Minor damage, ~4 trapped, road_accessible=True -> ambulance."
+    }
+  ],
+  "dispatch_orders": [
+    {
+      "order_id": "DSP-01",
+      "zone_id": "ZONE-04",
+      "priority_rank": 1,
+      "resource_type": "airlift",
+      "resource_id": "RES-AIR-01",
+      "unit_count": 1,
+      "route": {
+        "zone_id": "ZONE-04",
+        "origin_name": "Taramani Helipad & Relief Depot",
+        "origin_lat": 12.9782,
+        "origin_lon": 80.2272,
+        "dest_lat": 12.9854046,
+        "dest_lon": 80.2205973,
+        "transport_mode": "airlift",
+        "distance_km": 1.074,
+        "eta_min": 2.5,
+        "passable": true,
+        "geometry_geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2272,
+                12.9782
+              ],
+              [
+                80.2205973,
+                12.9854046
+              ]
+            ]
+          },
+          "properties": {
+            "zone_id": "ZONE-04",
+            "mode": "airlift"
+          }
+        },
+        "blocked_edges_avoided": 0
+      },
+      "rationale": "Dispatched 1x Coast Guard Relief Helicopter & Supply Drop from Taramani Helipad & Relief Depot via airlift (1.07 km, ETA 2.5 min, avoided 0 blocked edges)."
+    },
+    {
+      "order_id": "DSP-02",
+      "zone_id": "ZONE-03",
+      "priority_rank": 2,
+      "resource_type": "rescue_boat",
+      "resource_id": "RES-BOAT-01",
+      "unit_count": 1,
+      "route": {
+        "zone_id": "ZONE-03",
+        "origin_name": "Adyar Fire & Rescue Staging Station",
+        "origin_lat": 12.9918,
+        "origin_lon": 80.2242,
+        "dest_lat": 12.9834158,
+        "dest_lon": 80.2206827,
+        "transport_mode": "rescue_boat",
+        "distance_km": 1.007,
+        "eta_min": 5.4,
+        "passable": true,
+        "geometry_geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2242,
+                12.9918
+              ],
+              [
+                80.2206827,
+                12.9834158
+              ]
+            ]
+          },
+          "properties": {
+            "zone_id": "ZONE-03",
+            "mode": "rescue_boat"
+          }
+        },
+        "blocked_edges_avoided": 0
+      },
+      "rationale": "Dispatched 1x NDRF Inflatable Rescue Boat Unit Alpha from Adyar Fire & Rescue Staging Station via rescue_boat (1.01 km, ETA 5.4 min, avoided 0 blocked edges)."
+    },
+    {
+      "order_id": "DSP-03",
+      "zone_id": "ZONE-01",
+      "priority_rank": 3,
+      "resource_type": "ndrf_team",
+      "resource_id": "RES-NDRF-01",
+      "unit_count": 1,
+      "route": {
+        "zone_id": "ZONE-01",
+        "origin_name": "Velachery Government Relief & Medical Camp",
+        "origin_lat": 12.9768,
+        "origin_lon": 80.2212,
+        "dest_lat": 12.9794114,
+        "dest_lon": 80.2181733,
+        "transport_mode": "ambulance",
+        "distance_km": 0.879,
+        "eta_min": 3.7,
+        "passable": true,
+        "geometry_geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2212,
+                12.9768
+              ],
+              [
+                80.2205,
+                12.976
+              ],
+              [
+                80.221,
+                12.98
+              ],
+              [
+                80.2181733,
+                12.9794114
+              ]
+            ]
+          },
+          "properties": {
+            "zone_id": "ZONE-01",
+            "mode": "ambulance"
+          }
+        },
+        "blocked_edges_avoided": 0
+      },
+      "rationale": "Dispatched 1x SDRF / NDRF Swift-Water Extraction Team from Velachery Government Relief & Medical Camp via ambulance (0.88 km, ETA 3.7 min, avoided 0 blocked edges)."
+    },
+    {
+      "order_id": "DSP-04",
+      "zone_id": "ZONE-02",
+      "priority_rank": 4,
+      "resource_type": "ndrf_team",
+      "resource_id": "RES-NDRF-01",
+      "unit_count": 1,
+      "route": {
+        "zone_id": "ZONE-02",
+        "origin_name": "Velachery Government Relief & Medical Camp",
+        "origin_lat": 12.9768,
+        "origin_lon": 80.2212,
+        "dest_lat": 12.9813904,
+        "dest_lon": 80.2196357,
+        "transport_mode": "ambulance",
+        "distance_km": 0.779,
+        "eta_min": 3.4,
+        "passable": true,
+        "geometry_geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2212,
+                12.9768
+              ],
+              [
+                80.2205,
+                12.976
+              ],
+              [
+                80.221,
+                12.98
+              ],
+              [
+                80.2196357,
+                12.9813904
+              ]
+            ]
+          },
+          "properties": {
+            "zone_id": "ZONE-02",
+            "mode": "ambulance"
+          }
+        },
+        "blocked_edges_avoided": 0
+      },
+      "rationale": "Dispatched 1x SDRF / NDRF Swift-Water Extraction Team from Velachery Government Relief & Medical Camp via ambulance (0.78 km, ETA 3.4 min, avoided 0 blocked edges)."
+    }
+  ],
+  "agent_trace": [
+    {
+      "step_idx": 1,
+      "agent_name": "Image Interpretation Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "cluster_detections(eps_meters=95.0)"
+      ],
+      "summary": "Grouped 60 UAV detections into 4 spatial incident hotspots across Chennai (Adyar/Velachery); 3 cluster(s) flagged for review.",
+      "rationale": "Grouped 60 UAV detections into 4 spatial incident hotspots across Chennai (Adyar/Velachery); 3 cluster(s) flagged for review.",
+      "duration_ms": 1.27
+    },
+    {
+      "step_idx": 2,
+      "agent_name": "Damage Analysis Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "analyze_cluster_damage(sar+optical+uav)"
+      ],
+      "summary": "Assessed 4-tier damage across 4 zones",
+      "rationale": "Fused SAR (-8.4 dB) and Optical \u0394NDWI flood masks (1.3028 sq km total): - CLU-01: Minor damage, ~4 trapped people, 0.504 km flooded roads nearby; - CLU-02: Minor damage, ~4 trapped people, 0.504 km flooded roads nearby; - CLU-03: Destroyed damage, ~4 trapped people, 1.625 km flooded roads nearby; - CLU-04: Destroyed damage, ~5 trapped people, 1.625 km flooded roads nearby",
+      "duration_ms": 9.18
+    },
+    {
+      "step_idx": 3,
+      "agent_name": "Spatial Reasoning Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "assess_zone_isolation",
+        "find_nearest_accessible_facilities"
+      ],
+      "summary": "Checked road access & facilities for 4 zones",
+      "rationale": "Evaluated OSMnx road accessibility (6/12 segments blocked): - ZONE-01 (CLU-01): road_accessible=True, mode=ambulance, nearest=['Velachery Government Relief & Medical Camp', 'Taramani Helipad & Relief Depot']; - ZONE-02 (CLU-02): road_accessible=True, mode=ambulance, nearest=['Velachery Government Relief & Medical Camp', 'Taramani Helipad & Relief Depot']; - ZONE-03 (CLU-03): road_accessible=False, mode=airlift, nearest=['Velachery Government Relief & Medical Camp', 'Guindy Multi-Specialty Emergency Hospital']; - ZONE-04 (CLU-04): road_accessible=False, mode=airlift, nearest=['Guindy Multi-Specialty Emergency Hospital', 'Anna University Flood Relief Shelter']",
+      "duration_ms": 0.27
+    },
+    {
+      "step_idx": 4,
+      "agent_name": "Prioritization Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "compute_priority_score(weighted_formula)"
+      ],
+      "summary": "Ranked 4 zones by weighted emergency urgency",
+      "rationale": "Ranked zones via transparent weighted formula (people, damage, isolation, facility risk): - ZONE-04: Rank #1 (score=91.5): Destroyed damage, ~5 trapped, road_accessible=False -> airlift. - ZONE-03: Rank #2 (score=87.5): Destroyed damage, ~4 trapped, road_accessible=False -> airlift. - ZONE-01: Rank #3 (score=35.0): Minor damage, ~4 trapped, road_accessible=True -> ambulance. - ZONE-02: Rank #4 (score=35.0): Minor damage, ~4 trapped, road_accessible=True -> ambulance.",
+      "duration_ms": 0.15
+    },
+    {
+      "step_idx": 5,
+      "agent_name": "Emergency Response Planning Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "plan_resource_dispatch",
+        "compute_safe_route"
+      ],
+      "summary": "Issued 4 resource dispatch order(s)",
+      "rationale": "Generated 4 feasible dispatch order(s): - DSP-01 -> ZONE-04 (Rank #1): 1x airlift from Taramani Helipad & Relief Depot (1.07 km, ETA 2.5 min) - DSP-02 -> ZONE-03 (Rank #2): 1x rescue_boat from Adyar Fire & Rescue Staging Station (1.01 km, ETA 5.4 min) - DSP-03 -> ZONE-01 (Rank #3): 1x ndrf_team from Velachery Government Relief & Medical Camp (0.88 km, ETA 3.7 min) - DSP-04 -> ZONE-02 (Rank #4): 1x ndrf_team from Velachery Government Relief & Medical Camp (0.78 km, ETA 3.4 min)",
+      "duration_ms": 2.75
+    }
+  ],
+  "mpe_metrics": {
+    "target_mpe_m": 10.0,
+    "checkpoint_count": 8,
+    "exact_mean_error_m": 0.009,
+    "mean_positional_error_m": 2.576,
+    "median_error_m": 2.393,
+    "p90_error_m": 4.327,
+    "max_error_m": 4.804,
+    "passes_10m_target": true,
+    "yolo_detection_count_evaluated": 60,
+    "yolo_detection_mpe_m": 4.053,
+    "report_chart_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\outputs\\mpe_report.png"
+  },
+  "edge_benchmark": {
+    "backbone": "yolo11n",
+    "ort_providers": [
+      "CPUExecutionProvider"
+    ],
+    "variants": {
+      "pytorch_fp32": {
+        "model_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\models\\yolo11n.pt",
+        "model_size_mb": 5.35,
+        "frames_tested": 24,
+        "mean_latency_ms": 52.89,
+        "p95_latency_ms": 62.73,
+        "fps": 18.91,
+        "avg_detections_per_frame": 0.79,
+        "peak_rss_mb": 529.3
+      },
+      "onnx_fp32": {
+        "model_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\models\\yolo11n.onnx",
+        "model_size_mb": 10.21,
+        "frames_tested": 24,
+        "mean_latency_ms": 70.08,
+        "p95_latency_ms": 107.03,
+        "fps": 14.27,
+        "avg_detections_per_frame": 0.92,
+        "peak_rss_mb": 620.0
+      },
+      "onnx_int8": {
+        "model_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\models\\yolo11n_int8.onnx",
+        "model_size_mb": 10.23,
+        "frames_tested": 24,
+        "mean_latency_ms": 68.99,
+        "p95_latency_ms": 110.09,
+        "fps": 14.5,
+        "avg_detections_per_frame": 0.92,
+        "peak_rss_mb": 620.6
+      }
+    },
+    "jetson_tensorrt_export_cmd": "yolo export model=models/yolo11n.pt format=engine half=True device=0"
+  },
+  "video_url": "/outputs/annotated_uav.mp4",
+  "video_codec": "h264_libx264",
+  "road_stats": {
+    "total_segments": 12,
+    "passable_segments": 6,
+    "blocked_segments": 6,
+    "flooded_road_km": 3.494
+  },
+  "roads_geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2205,
+              12.976
+            ],
+            [
+              80.221,
+              12.98
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "1-2-0",
+          "reverse_edge_id": "2-1-0",
+          "name": "Velachery Main Road",
+          "length_m": 448.6,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2205,
+              12.976
+            ],
+            [
+              80.2265,
+              12.9775
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "1-9-0",
+          "reverse_edge_id": "9-1-0",
+          "name": "Velachery-Taramani Road",
+          "length_m": 672.1,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.221,
+              12.98
+            ],
+            [
+              80.2215,
+              12.9845
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "2-3-0",
+          "reverse_edge_id": "3-2-0",
+          "name": "Velachery Bypass Road",
+          "length_m": 503.9,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.221,
+              12.98
+            ],
+            [
+              80.214,
+              12.9815
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "2-6-0",
+          "reverse_edge_id": "6-2-0",
+          "name": "Race Course Road",
+          "length_m": 777.6,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2265,
+              12.9775
+            ],
+            [
+              80.2275,
+              12.9835
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "9-10-0",
+          "reverse_edge_id": "10-9-0",
+          "name": "IT Expressway Link",
+          "length_m": 676.7,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2215,
+              12.9845
+            ],
+            [
+              80.222,
+              12.9885
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "3-4-0",
+          "reverse_edge_id": "4-3-0",
+          "name": "100 Feet Taramani Link Road",
+          "length_m": 448.6,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2215,
+              12.9845
+            ],
+            [
+              80.2155,
+              12.986
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "3-7-0",
+          "reverse_edge_id": "7-3-0",
+          "name": "Gandhi Mandapam Road",
+          "length_m": 672.1,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.214,
+              12.9815
+            ],
+            [
+              80.2155,
+              12.986
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "6-7-0",
+          "reverse_edge_id": "7-6-0",
+          "name": "Guindy Link Road",
+          "length_m": 526.7,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.222,
+              12.9885
+            ],
+            [
+              80.2235,
+              12.992
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "4-5-0",
+          "reverse_edge_id": "5-4-0",
+          "name": "Adyar Bridge Approach",
+          "length_m": 422.2,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.222,
+              12.9885
+            ],
+            [
+              80.2275,
+              12.9835
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "4-10-0",
+          "reverse_edge_id": "10-4-0",
+          "name": "Adyar Canal Bank Road",
+          "length_m": 816.0,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2155,
+              12.986
+            ],
+            [
+              80.217,
+              12.9905
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "7-8-0",
+          "reverse_edge_id": "8-7-0",
+          "name": "Sardar Patel Road",
+          "length_m": 526.7,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2235,
+              12.992
+            ],
+            [
+              80.217,
+              12.9905
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "5-8-0",
+          "reverse_edge_id": "8-5-0",
+          "name": "Kotturpuram High Road",
+          "length_m": 724.7,
+          "passable": true,
+          "block_reason": null
+        }
+      }
+    ]
+  },
+  "blocked_edge_ids": [],
+  "llm_status": {
+    "env_file_exists": true,
+    "gemini_key_configured": true,
+    "gemini_key_length": 53,
+    "gemini_model": "gemini-2.5-flash",
+    "llm_mode": "auto"
+  }
+}

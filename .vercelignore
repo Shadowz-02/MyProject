@@ -1,0 +1,12 @@
+.venv
+.git
+tests
+notebooks
+models
+data/sample_chennai
+outputs/llm_cache
+outputs/uploads
+__pycache__
+.pytest_cache
+.env
+*.log

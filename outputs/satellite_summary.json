@@ -1,0 +1,21 @@
+{
+  "aoi_name": "Chennai (Adyar / Velachery)",
+  "flood_area_sq_km": 1.3028,
+  "affected_road_km": 3.868,
+  "sar_flood_geojson_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\outputs\\sat_sar_flood.geojson",
+  "optical_damage_geojson_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\outputs\\sat_optical_damage.geojson",
+  "band_indices": {
+    "mean_delta_ndwi_flooded": 0.9115,
+    "mean_sar_drop_db_flooded": -8.442,
+    "mean_mndwi_flooded": 0.7584,
+    "mean_ndvi_aoi": 0.2416,
+    "mean_ndmi_flooded": 0.2696,
+    "mean_red_edge_ratio": 1.4209
+  },
+  "severity_breakdown": {
+    "No Damage": 0,
+    "Minor": 0,
+    "Major": 3,
+    "Destroyed": 1
+  }
+}

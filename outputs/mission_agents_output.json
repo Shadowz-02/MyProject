@@ -1,0 +1,738 @@
+{
+  "clusters": [
+    {
+      "cluster_id": "CLU-01",
+      "center_lat": 12.9794114,
+      "center_lon": 80.2181733,
+      "person_count": 10,
+      "vehicle_count": 9,
+      "building_count": 0,
+      "avg_confidence": 0.5615,
+      "needs_human_review": true,
+      "summary": "CLU-01: 10 people, 9 vehicles, 0 buildings at (12.97941, 80.21817) | avg conf 0.56",
+      "detection_ids": [
+        "DET-0001",
+        "DET-0002",
+        "DET-0003",
+        "DET-0004",
+        "DET-0005",
+        "DET-0006",
+        "DET-0007",
+        "DET-0008",
+        "DET-0009",
+        "DET-0010",
+        "DET-0011",
+        "DET-0012",
+        "DET-0013",
+        "DET-0014",
+        "DET-0015",
+        "DET-0016",
+        "DET-0017",
+        "DET-0018",
+        "DET-0019"
+      ]
+    },
+    {
+      "cluster_id": "CLU-02",
+      "center_lat": 12.9813904,
+      "center_lon": 80.2196357,
+      "person_count": 5,
+      "vehicle_count": 0,
+      "building_count": 0,
+      "avg_confidence": 0.654,
+      "needs_human_review": false,
+      "summary": "CLU-02: 5 people, 0 vehicles, 0 buildings at (12.98139, 80.21964) | avg conf 0.65",
+      "detection_ids": [
+        "DET-0020",
+        "DET-0021",
+        "DET-0022",
+        "DET-0023",
+        "DET-0024"
+      ]
+    },
+    {
+      "cluster_id": "CLU-03",
+      "center_lat": 12.9834158,
+      "center_lon": 80.2206827,
+      "person_count": 14,
+      "vehicle_count": 13,
+      "building_count": 0,
+      "avg_confidence": 0.5263,
+      "needs_human_review": true,
+      "summary": "CLU-03: 14 people, 13 vehicles, 0 buildings at (12.98342, 80.22068) | avg conf 0.53",
+      "detection_ids": [
+        "DET-0025",
+        "DET-0026",
+        "DET-0027",
+        "DET-0028",
+        "DET-0029",
+        "DET-0030",
+        "DET-0031",
+        "DET-0032",
+        "DET-0033",
+        "DET-0034",
+        "DET-0035",
+        "DET-0036",
+        "DET-0037",
+        "DET-0038",
+        "DET-0039",
+        "DET-0040",
+        "DET-0041",
+        "DET-0042",
+        "DET-0043",
+        "DET-0044",
+        "DET-0045",
+        "DET-0046",
+        "DET-0047",
+        "DET-0048",
+        "DET-0049",
+        "DET-0050",
+        "DET-0051"
+      ]
+    },
+    {
+      "cluster_id": "CLU-04",
+      "center_lat": 12.9854046,
+      "center_lon": 80.2205973,
+      "person_count": 9,
+      "vehicle_count": 0,
+      "building_count": 0,
+      "avg_confidence": 0.4749,
+      "needs_human_review": true,
+      "summary": "CLU-04: 9 people, 0 vehicles, 0 buildings at (12.98540, 80.22060) | avg conf 0.47",
+      "detection_ids": [
+        "DET-0052",
+        "DET-0053",
+        "DET-0054",
+        "DET-0055",
+        "DET-0056",
+        "DET-0057",
+        "DET-0058",
+        "DET-0059",
+        "DET-0060"
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "zone_id": "ZONE-04",
+      "cluster_id": "CLU-04",
+      "center_lat": 12.9854046,
+      "center_lon": 80.2205973,
+      "damage_level": "Destroyed",
+      "trapped_people": 5,
+      "flooded_road_km": 1.625,
+      "nearby_facilities": [
+        "Guindy Multi-Specialty Emergency Hospital",
+        "Anna University Flood Relief Shelter",
+        "Adyar Fire & Rescue Staging Station"
+      ],
+      "road_accessible": false,
+      "recommended_transport": "airlift",
+      "priority_score": 91.5,
+      "priority_rank": 1,
+      "rationale": "Rank #1 (score=91.5): Destroyed damage, ~5 trapped, road_accessible=False -> airlift."
+    },
+    {
+      "zone_id": "ZONE-03",
+      "cluster_id": "CLU-03",
+      "center_lat": 12.9834158,
+      "center_lon": 80.2206827,
+      "damage_level": "Destroyed",
+      "trapped_people": 4,
+      "flooded_road_km": 1.625,
+      "nearby_facilities": [
+        "Velachery Government Relief & Medical Camp",
+        "Guindy Multi-Specialty Emergency Hospital",
+        "Anna University Flood Relief Shelter"
+      ],
+      "road_accessible": false,
+      "recommended_transport": "airlift",
+      "priority_score": 87.5,
+      "priority_rank": 2,
+      "rationale": "Rank #2 (score=87.5): Destroyed damage, ~4 trapped, road_accessible=False -> airlift."
+    },
+    {
+      "zone_id": "ZONE-01",
+      "cluster_id": "CLU-01",
+      "center_lat": 12.9794114,
+      "center_lon": 80.2181733,
+      "damage_level": "Minor",
+      "trapped_people": 4,
+      "flooded_road_km": 0.504,
+      "nearby_facilities": [
+        "Velachery Government Relief & Medical Camp",
+        "Taramani Helipad & Relief Depot",
+        "Guindy Multi-Specialty Emergency Hospital"
+      ],
+      "road_accessible": true,
+      "recommended_transport": "ambulance",
+      "priority_score": 35.0,
+      "priority_rank": 3,
+      "rationale": "Rank #3 (score=35.0): Minor damage, ~4 trapped, road_accessible=True -> ambulance."
+    },
+    {
+      "zone_id": "ZONE-02",
+      "cluster_id": "CLU-02",
+      "center_lat": 12.9813904,
+      "center_lon": 80.2196357,
+      "damage_level": "Minor",
+      "trapped_people": 4,
+      "flooded_road_km": 0.504,
+      "nearby_facilities": [
+        "Velachery Government Relief & Medical Camp",
+        "Taramani Helipad & Relief Depot",
+        "Guindy Multi-Specialty Emergency Hospital"
+      ],
+      "road_accessible": true,
+      "recommended_transport": "ambulance",
+      "priority_score": 35.0,
+      "priority_rank": 4,
+      "rationale": "Rank #4 (score=35.0): Minor damage, ~4 trapped, road_accessible=True -> ambulance."
+    }
+  ],
+  "dispatch_orders": [
+    {
+      "order_id": "DSP-01",
+      "zone_id": "ZONE-04",
+      "priority_rank": 1,
+      "resource_type": "airlift",
+      "resource_id": "RES-AIR-01",
+      "unit_count": 1,
+      "route": {
+        "zone_id": "ZONE-04",
+        "origin_name": "Taramani Helipad & Relief Depot",
+        "origin_lat": 12.9782,
+        "origin_lon": 80.2272,
+        "dest_lat": 12.9854046,
+        "dest_lon": 80.2205973,
+        "transport_mode": "airlift",
+        "distance_km": 1.074,
+        "eta_min": 2.5,
+        "passable": true,
+        "geometry_geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2272,
+                12.9782
+              ],
+              [
+                80.2205973,
+                12.9854046
+              ]
+            ]
+          },
+          "properties": {
+            "zone_id": "ZONE-04",
+            "mode": "airlift"
+          }
+        },
+        "blocked_edges_avoided": 0
+      },
+      "rationale": "Dispatched 1x Coast Guard Relief Helicopter & Supply Drop from Taramani Helipad & Relief Depot via airlift (1.07 km, ETA 2.5 min, avoided 0 blocked edges)."
+    },
+    {
+      "order_id": "DSP-02",
+      "zone_id": "ZONE-03",
+      "priority_rank": 2,
+      "resource_type": "rescue_boat",
+      "resource_id": "RES-BOAT-01",
+      "unit_count": 1,
+      "route": {
+        "zone_id": "ZONE-03",
+        "origin_name": "Adyar Fire & Rescue Staging Station",
+        "origin_lat": 12.9918,
+        "origin_lon": 80.2242,
+        "dest_lat": 12.9834158,
+        "dest_lon": 80.2206827,
+        "transport_mode": "rescue_boat",
+        "distance_km": 1.007,
+        "eta_min": 5.4,
+        "passable": true,
+        "geometry_geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2242,
+                12.9918
+              ],
+              [
+                80.2206827,
+                12.9834158
+              ]
+            ]
+          },
+          "properties": {
+            "zone_id": "ZONE-03",
+            "mode": "rescue_boat"
+          }
+        },
+        "blocked_edges_avoided": 0
+      },
+      "rationale": "Dispatched 1x NDRF Inflatable Rescue Boat Unit Alpha from Adyar Fire & Rescue Staging Station via rescue_boat (1.01 km, ETA 5.4 min, avoided 0 blocked edges)."
+    },
+    {
+      "order_id": "DSP-03",
+      "zone_id": "ZONE-01",
+      "priority_rank": 3,
+      "resource_type": "ndrf_team",
+      "resource_id": "RES-NDRF-01",
+      "unit_count": 1,
+      "route": {
+        "zone_id": "ZONE-01",
+        "origin_name": "Velachery Government Relief & Medical Camp",
+        "origin_lat": 12.9768,
+        "origin_lon": 80.2212,
+        "dest_lat": 12.9794114,
+        "dest_lon": 80.2181733,
+        "transport_mode": "ambulance",
+        "distance_km": 0.879,
+        "eta_min": 3.7,
+        "passable": true,
+        "geometry_geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2212,
+                12.9768
+              ],
+              [
+                80.2205,
+                12.976
+              ],
+              [
+                80.221,
+                12.98
+              ],
+              [
+                80.2181733,
+                12.9794114
+              ]
+            ]
+          },
+          "properties": {
+            "zone_id": "ZONE-01",
+            "mode": "ambulance"
+          }
+        },
+        "blocked_edges_avoided": 0
+      },
+      "rationale": "Dispatched 1x SDRF / NDRF Swift-Water Extraction Team from Velachery Government Relief & Medical Camp via ambulance (0.88 km, ETA 3.7 min, avoided 0 blocked edges)."
+    },
+    {
+      "order_id": "DSP-04",
+      "zone_id": "ZONE-02",
+      "priority_rank": 4,
+      "resource_type": "ndrf_team",
+      "resource_id": "RES-NDRF-01",
+      "unit_count": 1,
+      "route": {
+        "zone_id": "ZONE-02",
+        "origin_name": "Velachery Government Relief & Medical Camp",
+        "origin_lat": 12.9768,
+        "origin_lon": 80.2212,
+        "dest_lat": 12.9813904,
+        "dest_lon": 80.2196357,
+        "transport_mode": "ambulance",
+        "distance_km": 0.779,
+        "eta_min": 3.4,
+        "passable": true,
+        "geometry_geojson": {
+          "type": "Feature",
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                80.2212,
+                12.9768
+              ],
+              [
+                80.2205,
+                12.976
+              ],
+              [
+                80.221,
+                12.98
+              ],
+              [
+                80.2196357,
+                12.9813904
+              ]
+            ]
+          },
+          "properties": {
+            "zone_id": "ZONE-02",
+            "mode": "ambulance"
+          }
+        },
+        "blocked_edges_avoided": 0
+      },
+      "rationale": "Dispatched 1x SDRF / NDRF Swift-Water Extraction Team from Velachery Government Relief & Medical Camp via ambulance (0.78 km, ETA 3.4 min, avoided 0 blocked edges)."
+    }
+  ],
+  "agent_trace": [
+    {
+      "step_idx": 1,
+      "agent_name": "Image Interpretation Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "cluster_detections(eps_meters=95.0)"
+      ],
+      "summary": "Grouped 60 UAV detections into 4 spatial incident hotspots across Chennai (Adyar/Velachery); 3 cluster(s) flagged for review.",
+      "rationale": "Grouped 60 UAV detections into 4 spatial incident hotspots across Chennai (Adyar/Velachery); 3 cluster(s) flagged for review.",
+      "duration_ms": 1.27
+    },
+    {
+      "step_idx": 2,
+      "agent_name": "Damage Analysis Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "analyze_cluster_damage(sar+optical+uav)"
+      ],
+      "summary": "Assessed 4-tier damage across 4 zones",
+      "rationale": "Fused SAR (-8.4 dB) and Optical \u0394NDWI flood masks (1.3028 sq km total): - CLU-01: Minor damage, ~4 trapped people, 0.504 km flooded roads nearby; - CLU-02: Minor damage, ~4 trapped people, 0.504 km flooded roads nearby; - CLU-03: Destroyed damage, ~4 trapped people, 1.625 km flooded roads nearby; - CLU-04: Destroyed damage, ~5 trapped people, 1.625 km flooded roads nearby",
+      "duration_ms": 9.18
+    },
+    {
+      "step_idx": 3,
+      "agent_name": "Spatial Reasoning Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "assess_zone_isolation",
+        "find_nearest_accessible_facilities"
+      ],
+      "summary": "Checked road access & facilities for 4 zones",
+      "rationale": "Evaluated OSMnx road accessibility (6/12 segments blocked): - ZONE-01 (CLU-01): road_accessible=True, mode=ambulance, nearest=['Velachery Government Relief & Medical Camp', 'Taramani Helipad & Relief Depot']; - ZONE-02 (CLU-02): road_accessible=True, mode=ambulance, nearest=['Velachery Government Relief & Medical Camp', 'Taramani Helipad & Relief Depot']; - ZONE-03 (CLU-03): road_accessible=False, mode=airlift, nearest=['Velachery Government Relief & Medical Camp', 'Guindy Multi-Specialty Emergency Hospital']; - ZONE-04 (CLU-04): road_accessible=False, mode=airlift, nearest=['Guindy Multi-Specialty Emergency Hospital', 'Anna University Flood Relief Shelter']",
+      "duration_ms": 0.27
+    },
+    {
+      "step_idx": 4,
+      "agent_name": "Prioritization Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "compute_priority_score(weighted_formula)"
+      ],
+      "summary": "Ranked 4 zones by weighted emergency urgency",
+      "rationale": "Ranked zones via transparent weighted formula (people, damage, isolation, facility risk): - ZONE-04: Rank #1 (score=91.5): Destroyed damage, ~5 trapped, road_accessible=False -> airlift. - ZONE-03: Rank #2 (score=87.5): Destroyed damage, ~4 trapped, road_accessible=False -> airlift. - ZONE-01: Rank #3 (score=35.0): Minor damage, ~4 trapped, road_accessible=True -> ambulance. - ZONE-02: Rank #4 (score=35.0): Minor damage, ~4 trapped, road_accessible=True -> ambulance.",
+      "duration_ms": 0.15
+    },
+    {
+      "step_idx": 5,
+      "agent_name": "Emergency Response Planning Agent",
+      "llm_mode": "offline_fallback",
+      "tool_calls": [
+        "plan_resource_dispatch",
+        "compute_safe_route"
+      ],
+      "summary": "Issued 4 resource dispatch order(s)",
+      "rationale": "Generated 4 feasible dispatch order(s): - DSP-01 -> ZONE-04 (Rank #1): 1x airlift from Taramani Helipad & Relief Depot (1.07 km, ETA 2.5 min) - DSP-02 -> ZONE-03 (Rank #2): 1x rescue_boat from Adyar Fire & Rescue Staging Station (1.01 km, ETA 5.4 min) - DSP-03 -> ZONE-01 (Rank #3): 1x ndrf_team from Velachery Government Relief & Medical Camp (0.88 km, ETA 3.7 min) - DSP-04 -> ZONE-02 (Rank #4): 1x ndrf_team from Velachery Government Relief & Medical Camp (0.78 km, ETA 3.4 min)",
+      "duration_ms": 2.75
+    }
+  ],
+  "road_stats": {
+    "total_segments": 12,
+    "passable_segments": 6,
+    "blocked_segments": 6,
+    "flooded_road_km": 3.494
+  },
+  "roads_geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2205,
+              12.976
+            ],
+            [
+              80.221,
+              12.98
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "1-2-0",
+          "reverse_edge_id": "2-1-0",
+          "name": "Velachery Main Road",
+          "length_m": 448.6,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2205,
+              12.976
+            ],
+            [
+              80.2265,
+              12.9775
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "1-9-0",
+          "reverse_edge_id": "9-1-0",
+          "name": "Velachery-Taramani Road",
+          "length_m": 672.1,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.221,
+              12.98
+            ],
+            [
+              80.2215,
+              12.9845
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "2-3-0",
+          "reverse_edge_id": "3-2-0",
+          "name": "Velachery Bypass Road",
+          "length_m": 503.9,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.221,
+              12.98
+            ],
+            [
+              80.214,
+              12.9815
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "2-6-0",
+          "reverse_edge_id": "6-2-0",
+          "name": "Race Course Road",
+          "length_m": 777.6,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2265,
+              12.9775
+            ],
+            [
+              80.2275,
+              12.9835
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "9-10-0",
+          "reverse_edge_id": "10-9-0",
+          "name": "IT Expressway Link",
+          "length_m": 676.7,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2215,
+              12.9845
+            ],
+            [
+              80.222,
+              12.9885
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "3-4-0",
+          "reverse_edge_id": "4-3-0",
+          "name": "100 Feet Taramani Link Road",
+          "length_m": 448.6,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2215,
+              12.9845
+            ],
+            [
+              80.2155,
+              12.986
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "3-7-0",
+          "reverse_edge_id": "7-3-0",
+          "name": "Gandhi Mandapam Road",
+          "length_m": 672.1,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.214,
+              12.9815
+            ],
+            [
+              80.2155,
+              12.986
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "6-7-0",
+          "reverse_edge_id": "7-6-0",
+          "name": "Guindy Link Road",
+          "length_m": 526.7,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.222,
+              12.9885
+            ],
+            [
+              80.2235,
+              12.992
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "4-5-0",
+          "reverse_edge_id": "5-4-0",
+          "name": "Adyar Bridge Approach",
+          "length_m": 422.2,
+          "passable": true,
+          "block_reason": null
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.222,
+              12.9885
+            ],
+            [
+              80.2275,
+              12.9835
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "4-10-0",
+          "reverse_edge_id": "10-4-0",
+          "name": "Adyar Canal Bank Road",
+          "length_m": 816.0,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2155,
+              12.986
+            ],
+            [
+              80.217,
+              12.9905
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "7-8-0",
+          "reverse_edge_id": "8-7-0",
+          "name": "Sardar Patel Road",
+          "length_m": 526.7,
+          "passable": false,
+          "block_reason": "flooded"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              80.2235,
+              12.992
+            ],
+            [
+              80.217,
+              12.9905
+            ]
+          ]
+        },
+        "properties": {
+          "edge_id": "5-8-0",
+          "reverse_edge_id": "8-5-0",
+          "name": "Kotturpuram High Road",
+          "length_m": 724.7,
+          "passable": true,
+          "block_reason": null
+        }
+      }
+    ]
+  }
+}

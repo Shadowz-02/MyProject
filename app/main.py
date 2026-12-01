@@ -21,11 +21,12 @@ from app.pipeline import (
     SAMPLE_DIR,
     load_or_build_mission,
     reroute_with_blocked_edges,
+    resolve_output_file,
     run_full_pipeline,
+    writable_outputs_dir,
 )
 
 DASHBOARD_DIR = ROOT_DIR / "dashboard"
-UPLOAD_DIR = OUTPUTS_DIR / "uploads"
 
 app = FastAPI(
     title="PromptWars x TechSpark: Agentic AI Disaster Response System",
@@ -40,11 +41,10 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-OUTPUTS_DIR.mkdir(parents=True, exist_ok=True)
-DASHBOARD_DIR.mkdir(parents=True, exist_ok=True)
-
-app.mount("/static", StaticFiles(directory=str(DASHBOARD_DIR)), name="static")
-app.mount("/outputs", StaticFiles(directory=str(OUTPUTS_DIR)), name="outputs")
+if DASHBOARD_DIR.exists():
+    app.mount("/static", StaticFiles(directory=str(DASHBOARD_DIR)), name="static")
+if OUTPUTS_DIR.exists():
+    app.mount("/outputs", StaticFiles(directory=str(OUTPUTS_DIR)), name="outputs")
 
 
 class RunPipelineRequest(BaseModel):
@@ -71,7 +71,7 @@ def health_check() -> dict[str, Any]:
         "status": "ok",
         "aoi": "Chennai (Adyar / Velachery)",
         "llm": env_gemini_status(),
-        "mission_cached": (OUTPUTS_DIR / "mission_summary.json").exists(),
+        "mission_cached": resolve_output_file("mission_summary.json").exists(),
     }
 
 
@@ -105,17 +105,18 @@ async def upload_and_run(
     telemetry: UploadFile | None = File(default=None),
     llm_mode: str = Form(default="auto"),
 ) -> JSONResponse:
-    """Allow users to upload custom UAV video (+ optional telemetry JSON) and run full analysis."""
-    UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
+    """Allow users to upload custom UAV video (+ optional telemetry JSON) in full-ML deployments."""
+    upload_dir = writable_outputs_dir() / "uploads"
+    upload_dir.mkdir(parents=True, exist_ok=True)
     safe_vid_name = Path(video.filename or "uploaded_uav.mp4").name
-    vid_dest = UPLOAD_DIR / safe_vid_name
+    vid_dest = upload_dir / safe_vid_name
     with vid_dest.open("wb") as fh:
         shutil.copyfileobj(video.file, fh)
 
     telem_dest = SAMPLE_DIR / "uav_telemetry.json"
     if telemetry is not None and telemetry.filename:
         safe_tel_name = Path(telemetry.filename).name
-        telem_dest = UPLOAD_DIR / safe_tel_name
+        telem_dest = upload_dir / safe_tel_name
         with telem_dest.open("wb") as fh:
             shutil.copyfileobj(telemetry.file, fh)
 
@@ -130,10 +131,10 @@ async def upload_and_run(
 @app.get("/api/layers/{layer_name}")
 def get_geojson_layer(layer_name: str) -> JSONResponse:
     layer_map = {
-        "sar_flood": OUTPUTS_DIR / "sat_sar_flood.geojson",
-        "optical_damage": OUTPUTS_DIR / "sat_optical_damage.geojson",
-        "detections": OUTPUTS_DIR / "detections.geojson",
-        "roads": OUTPUTS_DIR / "roads_accessibility.geojson",
+        "sar_flood": resolve_output_file("sat_sar_flood.geojson"),
+        "optical_damage": resolve_output_file("sat_optical_damage.geojson"),
+        "detections": resolve_output_file("detections.geojson"),
+        "roads": resolve_output_file("roads_accessibility.geojson"),
         "facilities": CACHE_DIR / "chennai_facilities.geojson",
     }
     path = layer_map.get(layer_name)
@@ -144,9 +145,10 @@ def get_geojson_layer(layer_name: str) -> JSONResponse:
 
 @app.get("/api/export/geojson")
 def download_detections_geojson() -> FileResponse:
-    path = OUTPUTS_DIR / "detections.geojson"
+    path = resolve_output_file("detections.geojson")
     if not path.exists():
         load_or_build_mission()
+        path = resolve_output_file("detections.geojson")
     return FileResponse(
         path=path,
         media_type="application/geo+json",
@@ -156,9 +158,10 @@ def download_detections_geojson() -> FileResponse:
 
 @app.get("/api/export/csv")
 def download_detections_csv() -> FileResponse:
-    path = OUTPUTS_DIR / "detections.csv"
+    path = resolve_output_file("detections.csv")
     if not path.exists():
         load_or_build_mission()
+        path = resolve_output_file("detections.csv")
     return FileResponse(
         path=path,
         media_type="text/csv",
@@ -168,9 +171,10 @@ def download_detections_csv() -> FileResponse:
 
 @app.get("/api/export/dispatch")
 def download_dispatch_plan() -> FileResponse:
-    path = OUTPUTS_DIR / "mission_agents_output.json"
+    path = resolve_output_file("mission_agents_output.json")
     if not path.exists():
         load_or_build_mission()
+        path = resolve_output_file("mission_agents_output.json")
     return FileResponse(
         path=path,
         media_type="application/json",

@@ -54,7 +54,11 @@ class CachedGeminiClient:
         self.llm_mode = (llm_mode or status["llm_mode"] or "auto").lower()
         self.model_name = model_name or status["gemini_model"] or DEFAULT_GEMINI_MODEL
         self.cache_dir = Path(cache_dir or os.getenv("LLM_CACHE_DIR") or DEFAULT_CACHE_DIR)
-        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        try:
+            self.cache_dir.mkdir(parents=True, exist_ok=True)
+        except OSError:
+            self.cache_dir = Path("/tmp/llm_cache")
+            self.cache_dir.mkdir(parents=True, exist_ok=True)
         self._custom_invoker = invoker
         self._api_key = (os.getenv("GEMINI_API_KEY") or "").strip()
         self.key_configured = status["gemini_key_configured"]

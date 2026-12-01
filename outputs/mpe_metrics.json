@@ -1,0 +1,71 @@
+{
+  "target_mpe_m": 10.0,
+  "checkpoint_count": 8,
+  "exact_mean_error_m": 0.009,
+  "mean_positional_error_m": 2.576,
+  "median_error_m": 2.393,
+  "p90_error_m": 4.327,
+  "max_error_m": 4.804,
+  "passes_10m_target": true,
+  "yolo_detection_count_evaluated": 60,
+  "yolo_detection_mpe_m": 4.053,
+  "report_chart_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\outputs\\mpe_report.png",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP-VELACHERY-BUS-01-F3",
+      "frame_idx": 3,
+      "exact_error_m": 0.009,
+      "sensor_noise_error_m": 1.184,
+      "horizon_flagged": false
+    },
+    {
+      "checkpoint_id": "CP-VELACHERY-BUS-01-F6",
+      "frame_idx": 6,
+      "exact_error_m": 0.003,
+      "sensor_noise_error_m": 1.489,
+      "horizon_flagged": false
+    },
+    {
+      "checkpoint_id": "CP-VELACHERY-PEOPLE-02-F21",
+      "frame_idx": 21,
+      "exact_error_m": 0.009,
+      "sensor_noise_error_m": 0.76,
+      "horizon_flagged": false
+    },
+    {
+      "checkpoint_id": "CP-TARAMANI-BUS-03-F42",
+      "frame_idx": 42,
+      "exact_error_m": 0.01,
+      "sensor_noise_error_m": 4.122,
+      "horizon_flagged": false
+    },
+    {
+      "checkpoint_id": "CP-TARAMANI-BUS-03-F45",
+      "frame_idx": 45,
+      "exact_error_m": 0.008,
+      "sensor_noise_error_m": 3.298,
+      "horizon_flagged": false
+    },
+    {
+      "checkpoint_id": "CP-TARAMANI-BUS-03-F48",
+      "frame_idx": 48,
+      "exact_error_m": 0.006,
+      "sensor_noise_error_m": 3.61,
+      "horizon_flagged": false
+    },
+    {
+      "checkpoint_id": "CP-ADYAR-PEOPLE-04-F66",
+      "frame_idx": 66,
+      "exact_error_m": 0.012,
+      "sensor_noise_error_m": 4.804,
+      "horizon_flagged": false
+    },
+    {
+      "checkpoint_id": "CP-ADYAR-PEOPLE-04-F69",
+      "frame_idx": 69,
+      "exact_error_m": 0.015,
+      "sensor_noise_error_m": 1.34,
+      "horizon_flagged": false
+    }
+  ]
+}

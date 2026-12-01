@@ -1,0 +1,39 @@
+{
+  "backbone": "yolo11n",
+  "ort_providers": [
+    "CPUExecutionProvider"
+  ],
+  "variants": {
+    "pytorch_fp32": {
+      "model_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\models\\yolo11n.pt",
+      "model_size_mb": 5.35,
+      "frames_tested": 24,
+      "mean_latency_ms": 52.89,
+      "p95_latency_ms": 62.73,
+      "fps": 18.91,
+      "avg_detections_per_frame": 0.79,
+      "peak_rss_mb": 529.3
+    },
+    "onnx_fp32": {
+      "model_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\models\\yolo11n.onnx",
+      "model_size_mb": 10.21,
+      "frames_tested": 24,
+      "mean_latency_ms": 70.08,
+      "p95_latency_ms": 107.03,
+      "fps": 14.27,
+      "avg_detections_per_frame": 0.92,
+      "peak_rss_mb": 620.0
+    },
+    "onnx_int8": {
+      "model_path": "C:\\Users\\sarav\\Downloads\\Promptwars\\models\\yolo11n_int8.onnx",
+      "model_size_mb": 10.23,
+      "frames_tested": 24,
+      "mean_latency_ms": 68.99,
+      "p95_latency_ms": 110.09,
+      "fps": 14.5,
+      "avg_detections_per_frame": 0.92,
+      "peak_rss_mb": 620.6
+    }
+  },
+  "jetson_tensorrt_export_cmd": "yolo export model=models/yolo11n.pt format=engine half=True device=0"
+}

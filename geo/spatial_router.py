@@ -1,4 +1,4 @@
-"""OSMnx + NetworkX spatial reasoning, flood road-blocking, and safe rescue routing."""
+"""NetworkX + Shapely spatial reasoning, flood road-blocking, and safe rescue routing."""
 
 from __future__ import annotations
 
@@ -6,10 +6,8 @@ import json
 from pathlib import Path
 from typing import Any, Literal
 
-import geopandas as gpd
 import networkx as nx
-import osmnx as ox
-from shapely.geometry import LineString, Point
+from shapely.geometry import LineString, Point, shape
 from shapely.ops import unary_union
 
 from geo.camera_math import haversine_m
@@ -47,35 +45,82 @@ def _edge_geometry(graph: nx.MultiDiGraph, u: Any, v: Any, data: dict[str, Any])
     )
 
 
+def _load_graph_from_roads_geojson(roads_geojson_path: Path) -> nx.MultiDiGraph:
+    """Build NetworkX MultiDiGraph directly from cached GeoJSON (no osmnx/GDAL needed)."""
+    gj = json.loads(roads_geojson_path.read_text(encoding="utf-8"))
+    graph = nx.MultiDiGraph(crs="EPSG:4326")
+    for feat in gj.get("features", []):
+        props = feat.get("properties", {})
+        geom = shape(feat["geometry"])
+        if geom.geom_type != "LineString" or len(geom.coords) < 2:
+            continue
+        u = str(props.get("u", f"{geom.coords[0][0]:.6f},{geom.coords[0][1]:.6f}"))
+        v = str(props.get("v", f"{geom.coords[-1][0]:.6f},{geom.coords[-1][1]:.6f}"))
+        key = int(props.get("key", 0))
+        if u not in graph:
+            graph.add_node(u, x=float(geom.coords[0][0]), y=float(geom.coords[0][1]))
+        if v not in graph:
+            graph.add_node(v, x=float(geom.coords[-1][0]), y=float(geom.coords[-1][1]))
+        length_m = float(props.get("length", geom.length * 110000.0))
+        graph.add_edge(
+            u,
+            v,
+            key=key,
+            name=str(props.get("name", "Chennai Road")),
+            length=length_m,
+            geometry=geom,
+        )
+    return graph
+
+
 class SpatialRouter:
     """Evaluates road passability against flood polygons and computes safe rescue routes."""
 
     def __init__(
         self,
-        graphml_path: Path = CACHE_DIR / "chennai_roads.graphml",
+        roads_geojson_path: Path = CACHE_DIR / "chennai_roads.geojson",
         facilities_path: Path = CACHE_DIR / "chennai_facilities.geojson",
         sar_flood_path: Path = OUTPUTS_DIR / "sat_sar_flood.geojson",
         optical_damage_path: Path = OUTPUTS_DIR / "sat_optical_damage.geojson",
         extra_blocked_edge_ids: set[str] | None = None,
     ) -> None:
-        self.graphml_path = graphml_path
+        self.roads_geojson_path = roads_geojson_path
         self.facilities_path = facilities_path
-        self.graph: nx.MultiDiGraph = ox.load_graphml(graphml_path)
-        self.facilities_gdf: gpd.GeoDataFrame = (
-            gpd.read_file(facilities_path) if facilities_path.exists() else gpd.GeoDataFrame()
-        )
+        self.graph: nx.MultiDiGraph = _load_graph_from_roads_geojson(roads_geojson_path)
+        self.facilities: list[dict[str, Any]] = self._load_facilities(facilities_path)
         self.extra_blocked_edge_ids: set[str] = set(extra_blocked_edge_ids or set())
         self.flood_union = self._load_flood_union(sar_flood_path, optical_damage_path)
         self.roads_geojson = self._annotate_edges()
+
+    @staticmethod
+    def _load_facilities(facilities_path: Path) -> list[dict[str, Any]]:
+        if not facilities_path.exists():
+            return []
+        gj = json.loads(facilities_path.read_text(encoding="utf-8"))
+        items: list[dict[str, Any]] = []
+        for feat in gj.get("features", []):
+            geom = shape(feat["geometry"])
+            pt = geom.centroid if geom.geom_type != "Point" else geom
+            props = feat.get("properties", {})
+            items.append(
+                {
+                    "name": str(props.get("name", "Facility")),
+                    "facility_type": str(props.get("facility_type", "shelter")),
+                    "lat": float(pt.y),
+                    "lon": float(pt.x),
+                }
+            )
+        return items
 
     @staticmethod
     def _load_flood_union(sar_path: Path, opt_path: Path) -> Any:
         geoms: list[Any] = []
         for path in (sar_path, opt_path):
             if path.exists():
-                gdf = gpd.read_file(path)
-                for geom in gdf.geometry:
-                    if geom is not None and not geom.is_empty:
+                gj = json.loads(path.read_text(encoding="utf-8"))
+                for feat in gj.get("features", []):
+                    geom = shape(feat["geometry"])
+                    if not geom.is_empty:
                         geoms.append(geom)
         return unary_union(geoms) if geoms else None
 
@@ -90,7 +135,9 @@ class SpatialRouter:
             geom = _edge_geometry(self.graph, u, v, data)
             length_m = float(data.get("length", geom.length * 110000.0))
 
-            user_blocked = edge_id in self.extra_blocked_edge_ids or rev_id in self.extra_blocked_edge_ids
+            user_blocked = (
+                edge_id in self.extra_blocked_edge_ids or rev_id in self.extra_blocked_edge_ids
+            )
             flooded = bool(self.flood_union is not None and geom.intersects(self.flood_union))
 
             passable = not (user_blocked or flooded)
@@ -126,7 +173,7 @@ class SpatialRouter:
         return {"type": "FeatureCollection", "features": features}
 
     def passable_subgraph(self) -> nx.MultiDiGraph:
-        """Return view/copy of graph retaining only passable road edges."""
+        """Return copy of graph retaining only passable road edges."""
         g_ok = nx.MultiDiGraph(crs=self.graph.graph.get("crs", "EPSG:4326"))
         for nid, ndata in self.graph.nodes(data=True):
             g_ok.add_node(nid, **ndata)
@@ -137,7 +184,9 @@ class SpatialRouter:
 
     def road_stats(self) -> dict[str, Any]:
         total = len(self.roads_geojson["features"])
-        blocked = sum(1 for f in self.roads_geojson["features"] if not f["properties"]["passable"])
+        blocked = sum(
+            1 for f in self.roads_geojson["features"] if not f["properties"]["passable"]
+        )
         flooded_km = sum(
             f["properties"]["length_m"] / 1000.0
             for f in self.roads_geojson["features"]
@@ -158,22 +207,18 @@ class SpatialRouter:
         limit: int = 3,
     ) -> list[dict[str, Any]]:
         """Rank nearby hospitals/shelters/fire stations and test road reachability."""
-        if self.facilities_gdf.empty:
+        if not self.facilities:
             return []
 
         g_passable = self.passable_subgraph()
         src_node = _nearest_node(self.graph, lat, lon)
         results: list[dict[str, Any]] = []
 
-        for _, row in self.facilities_gdf.iterrows():
-            ftype = str(row.get("facility_type", "shelter"))
+        for fac in self.facilities:
+            ftype = fac["facility_type"]
             if facility_type and ftype != facility_type:
                 continue
-            geom = row.geometry
-            if geom is None:
-                continue
-            pt = geom.centroid if geom.geom_type != "Point" else geom
-            f_lat, f_lon = float(pt.y), float(pt.x)
+            f_lat, f_lon = fac["lat"], fac["lon"]
             straight_m = haversine_m(lat, lon, f_lat, f_lon)
 
             dst_node = _nearest_node(self.graph, f_lat, f_lon)
@@ -189,13 +234,15 @@ class SpatialRouter:
 
             results.append(
                 {
-                    "name": str(row.get("name", "Facility")),
+                    "name": fac["name"],
                     "facility_type": ftype,
                     "lat": round(f_lat, 6),
                     "lon": round(f_lon, 6),
                     "straight_distance_km": round(straight_m / 1000.0, 3),
                     "road_reachable": road_reachable,
-                    "road_distance_km": round(road_dist_m / 1000.0, 3) if road_dist_m is not None else None,
+                    "road_distance_km": (
+                        round(road_dist_m / 1000.0, 3) if road_dist_m is not None else None
+                    ),
                 }
             )
 
@@ -246,7 +293,6 @@ class SpatialRouter:
         orig_node = _nearest_node(self.graph, origin_lat, origin_lon)
         dest_node = _nearest_node(self.graph, dest_lat, dest_lon)
 
-        # Count how many blocked edges the unrestricted shortest path would touch
         blocked_on_unrestricted = 0
         try:
             unrestricted = nx.shortest_path(self.graph, orig_node, dest_node, weight="length")
@@ -334,11 +380,12 @@ class SpatialRouter:
         """Determine whether a disaster zone is road-accessible or requires rescue boat / airlift."""
         zone_pt = Point(lon, lat)
         in_flood = bool(self.flood_union is not None and self.flood_union.contains(zone_pt))
-        nearest_hosp = self.find_nearest_accessible_facilities(lat, lon, facility_type="hospital", limit=2)
+        nearest_hosp = self.find_nearest_accessible_facilities(
+            lat, lon, facility_type="hospital", limit=2
+        )
         nearest_any = self.find_nearest_accessible_facilities(lat, lon, facility_type=None, limit=3)
 
         any_road_ok = any(f["road_reachable"] for f in nearest_any)
-        # If zone centroid itself lies in flood polygon OR no nearby road corridor reaches a shelter/hospital
         if not any_road_ok:
             recommended = "airlift" if in_flood else "rescue_boat"
             road_accessible = False
@@ -349,7 +396,6 @@ class SpatialRouter:
             recommended = "ambulance"
             road_accessible = True
 
-        # Local flooded road length within ~350 m buffer
         buf = zone_pt.buffer(0.0032)
         local_flood_km = 0.0
         for feat in self.roads_geojson["features"]:
@@ -367,7 +413,9 @@ class SpatialRouter:
             "nearest_facilities": nearest_any,
         }
 
-    def export_roads_accessibility(self, output_path: Path = OUTPUTS_DIR / "roads_accessibility.geojson") -> Path:
+    def export_roads_accessibility(
+        self, output_path: Path = OUTPUTS_DIR / "roads_accessibility.geojson"
+    ) -> Path:
         output_path.parent.mkdir(parents=True, exist_ok=True)
         output_path.write_text(json.dumps(self.roads_geojson, indent=2), encoding="utf-8")
         return output_path
@@ -375,16 +423,5 @@ class SpatialRouter:
 
 if __name__ == "__main__":
     router = SpatialRouter()
-    out = router.export_roads_accessibility()
-    stats = router.road_stats()
-    hosp = router.find_nearest_accessible_facilities(12.9820, 80.2195, facility_type="hospital", limit=2)
-    iso = router.assess_zone_isolation(12.9820, 80.2195)
-    route = router.compute_safe_route(
-        zone_id="ZONE-1",
-        origin_name="Guindy Emergency Hospital",
-        origin_lat=12.9862,
-        origin_lon=80.2145,
-        dest_lat=12.9820,
-        dest_lon=80.2195,
-    )
-    print(json.dumps({"stats": stats, "hospitals": hosp, "isolation": iso, "route_passable": route.passable, "route_km": route.distance_km}, indent=2))
+    router.export_roads_accessibility()
+    print(json.dumps(router.road_stats(), indent=2))

@@ -1,0 +1,293 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2205,
+            12.976
+          ],
+          [
+            80.221,
+            12.98
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "1-2-0",
+        "reverse_edge_id": "2-1-0",
+        "name": "Velachery Main Road",
+        "length_m": 448.6,
+        "passable": true,
+        "block_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2205,
+            12.976
+          ],
+          [
+            80.2265,
+            12.9775
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "1-9-0",
+        "reverse_edge_id": "9-1-0",
+        "name": "Velachery-Taramani Road",
+        "length_m": 672.1,
+        "passable": true,
+        "block_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.221,
+            12.98
+          ],
+          [
+            80.2215,
+            12.9845
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "2-3-0",
+        "reverse_edge_id": "3-2-0",
+        "name": "Velachery Bypass Road",
+        "length_m": 503.9,
+        "passable": false,
+        "block_reason": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.221,
+            12.98
+          ],
+          [
+            80.214,
+            12.9815
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "2-6-0",
+        "reverse_edge_id": "6-2-0",
+        "name": "Race Course Road",
+        "length_m": 777.6,
+        "passable": true,
+        "block_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2215,
+            12.9845
+          ],
+          [
+            80.222,
+            12.9885
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "3-4-0",
+        "reverse_edge_id": "4-3-0",
+        "name": "100 Feet Taramani Link Road",
+        "length_m": 448.6,
+        "passable": false,
+        "block_reason": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2215,
+            12.9845
+          ],
+          [
+            80.2155,
+            12.986
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "3-7-0",
+        "reverse_edge_id": "7-3-0",
+        "name": "Gandhi Mandapam Road",
+        "length_m": 672.1,
+        "passable": false,
+        "block_reason": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.222,
+            12.9885
+          ],
+          [
+            80.2235,
+            12.992
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "4-5-0",
+        "reverse_edge_id": "5-4-0",
+        "name": "Adyar Bridge Approach",
+        "length_m": 422.2,
+        "passable": true,
+        "block_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.222,
+            12.9885
+          ],
+          [
+            80.2275,
+            12.9835
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "4-10-0",
+        "reverse_edge_id": "10-4-0",
+        "name": "Adyar Canal Bank Road",
+        "length_m": 816.0,
+        "passable": false,
+        "block_reason": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2235,
+            12.992
+          ],
+          [
+            80.217,
+            12.9905
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "5-8-0",
+        "reverse_edge_id": "8-5-0",
+        "name": "Kotturpuram High Road",
+        "length_m": 724.7,
+        "passable": true,
+        "block_reason": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.214,
+            12.9815
+          ],
+          [
+            80.2155,
+            12.986
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "6-7-0",
+        "reverse_edge_id": "7-6-0",
+        "name": "Guindy Link Road",
+        "length_m": 526.7,
+        "passable": false,
+        "block_reason": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2155,
+            12.986
+          ],
+          [
+            80.217,
+            12.9905
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "7-8-0",
+        "reverse_edge_id": "8-7-0",
+        "name": "Sardar Patel Road",
+        "length_m": 526.7,
+        "passable": false,
+        "block_reason": "flooded"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.2265,
+            12.9775
+          ],
+          [
+            80.2275,
+            12.9835
+          ]
+        ]
+      },
+      "properties": {
+        "edge_id": "9-10-0",
+        "reverse_edge_id": "10-9-0",
+        "name": "IT Expressway Link",
+        "length_m": 676.7,
+        "passable": true,
+        "block_reason": null
+      }
+    }
+  ]
+}
